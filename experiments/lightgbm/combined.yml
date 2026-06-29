@@ -1,6 +1,3 @@
-# NOTE: untested template — the combined dataset doesn't exist on disk yet.
-# Build it via build_datasets.py --tfidf-features ... and update datasets.main
-# below if the output path differs, then run this config to fill in real results.
 experiment_name: "lgbm_combined"
 description:
   datasets: "Combined flat_seq_plus_globals + TF-IDF dataset"
@@ -12,9 +9,9 @@ description:
   max_per_label: 100
 
 datasets:
-  main: datasets/processed/new/unbalanced/combined/dataset.pkl
+  main: datasets/processed/balanced/combined/dataset.pkl
 
-output_dir: artifacts/combined/lgbm/
+output_dir: artifacts/lightgbm/combined
 
 training:
   mode: "full"
