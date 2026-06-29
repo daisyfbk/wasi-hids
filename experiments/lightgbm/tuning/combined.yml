@@ -1,0 +1,62 @@
+# NOTE: untested template — the combined dataset doesn't exist on disk yet.
+# Build it via build_datasets.py --tfidf-features ... and update datasets.main
+# below if the output path differs, then run this config to search hyperparameters.
+experiment_name: "lgbm_tuning_combined"
+description:
+  datasets: "Combined flat_seq_plus_globals + TF-IDF dataset"
+  mode: "Tuning full"
+  random_state: 42
+  test_size: 0.2
+  val_size: 0.2
+  max_len: 10
+  max_per_label: 100
+
+datasets:
+  main: datasets/processed/new/unbalanced/combined/dataset.pkl
+
+output_dir: artifacts/combined/tuning/lgbm/
+tuning:
+  mode: "full"
+  metric: "f1"
+  n_trials: 100
+  search_space:
+    lgbm:
+      n_estimators:
+        type: range
+        values: [200, 3000, 200]
+      learning_rate:
+        type: range
+        values: [0.01, 0.3, 0.01]
+      max_depth:
+        type: choice
+        values: [-1, 4, 6, 8, 10, 12, 20]
+      num_leaves:
+        type: choice
+        values: [15, 31, 63, 127, 255]
+      min_child_samples:
+        type: choice
+        values: [5, 10, 20, 40, 80, 160]
+      subsample:
+        type: range
+        values: [0.6, 1.0, 0.1]
+      subsample_freq:
+        type: choice
+        values: [0, 1, 5, 10]
+      colsample_bytree:
+        type: range
+        values: [0.6, 1.0, 0.1]
+      reg_alpha:
+        type: choice
+        values: [0.0, 0.1, 1.0, 5.0, 10.0]
+      reg_lambda:
+        type: choice
+        values: [0.0, 0.1, 1.0, 5.0, 10.0]
+      min_split_gain:
+        type: choice
+        values: [0.0, 0.01, 0.05, 0.1]
+      random_state:
+        type: choice
+        values: [42]
+      n_jobs:
+        type: choice
+        values: [-1]

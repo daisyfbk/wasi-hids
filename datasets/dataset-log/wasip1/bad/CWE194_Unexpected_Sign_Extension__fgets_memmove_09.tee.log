@@ -1,0 +1,19 @@
+2025-07-07T13:02:45.633025Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 56))
+2025-07-07T13:02:45.633177Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11970 argv_buf=*guest 0x11930
+2025-07-07T13:02:45.633213Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:45.633229Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:45.633244Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893365633243219)
+2025-07-07T13:02:45.633302Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(0) iovs=*guest 0x117e8/1
+2025-07-07T13:02:45.633701Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(37)
+Error: failed to run main module `CWE194_Unexpected_Sign_Extension__fgets_memmove_09.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x639d - CWE194_Unexpected_Sign_Extension__fgets_memmove_09.wasm!memmove
+           1:    0x40b - CWE194_Unexpected_Sign_Extension__fgets_memmove_09.wasm!CWE194_Unexpected_Sign_Extension__fgets_memmove_09_bad
+           2:    0x4bc - CWE194_Unexpected_Sign_Extension__fgets_memmove_09.wasm!main
+           3:   0x2642 - CWE194_Unexpected_Sign_Extension__fgets_memmove_09.wasm!__main_void
+           4:    0x26c - CWE194_Unexpected_Sign_Extension__fgets_memmove_09.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: out of bounds memory access

@@ -1,0 +1,972 @@
+2025-07-08T09:32:56.474784Z  INFO ThreadId(01) wasmer_run: wasmer_cli::commands::run: Input source: File("CWE121_Stack_Based_Buffer_Overflow__dest_wchar_t_declare_cpy_65a.wasm")
+2025-07-08T09:32:56.474886Z  INFO ThreadId(01) wasmer_run: wasmer_cli::commands::run: Input file path: CWE121_Stack_Based_Buffer_Overflow__dest_wchar_t_declare_cpy_65a.wasm
+2025-07-08T09:32:56.474901Z  INFO ThreadId(01) wasmer_run: wasmer_cli::commands::run: Found file: CWE121_Stack_Based_Buffer_Overflow__dest_wchar_t_declare_cpy_65a.wasm
+2025-07-08T09:32:56.483718Z  INFO ThreadId(01) wasmer_run: wasmer_cli::commands::run: Read 242535 bytes from file
+2025-07-08T09:32:56.483738Z  INFO ThreadId(01) wasmer_run: wasmer_cli::commands::run: Valid WebAssembly module detected, magic header verified
+2025-07-08T09:32:56.483743Z  INFO ThreadId(01) wasmer_run: wasmer_cli::commands::run: Attempting to detect WebAssembly features from binary
+2025-07-08T09:32:56.485016Z  INFO ThreadId(01) wasmer_run: wasmer_cli::commands::run: Executing on backend "cranelift"
+2025-07-08T09:32:56.485959Z DEBUG ThreadId(07) virtual_mio::selector: orphaned event token=0
+2025-07-08T09:32:56.486194Z DEBUG ThreadId(01) wasmer_run:resolve_target:from_file:load_module:load: wasmer_wasix::runtime::module_cache::shared: close time.busy=4.32µs time.idle=2.85µs key=D6817F16B5412E24
+2025-07-08T09:32:56.486724Z DEBUG ThreadId(01) wasmer_run:resolve_target:from_file:load_module:load: wasmer_wasix::runtime::module_cache::filesystem: close time.busy=46.2µs time.idle=426µs key=D6817F16B5412E24
+2025-07-08T09:32:56.487260Z DEBUG ThreadId(01) wasmer_run:resolve_target:from_file:load_module:validate: wasmer::backend::sys::entities::module: close time.busy=511µs time.idle=1.18µs
+2025-07-08T09:32:56.489956Z TRACE ThreadId(10) wasmer_compiler_cranelift::translator::func_translator: translate(2 bytes, u0:0(i64 vmctx) system_v)
+2025-07-08T09:32:56.489955Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(315 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.490129Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF instructions to optimize: 2    
+2025-07-08T09:32:56.490147Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.490196Z DEBUG ThreadId(10) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.490228Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 185    
+2025-07-08T09:32:56.490242Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 11    
+2025-07-08T09:32:56.490243Z DEBUG ThreadId(10) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 2, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 0, elaborate_memoize_hit: 0, elaborate_memoize_miss: 0, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 2, elaborate_func_post_insts: 2, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.490299Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   6 formals, of which 0 const.    
+2025-07-08T09:32:56.490348Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 2    
+2025-07-08T09:32:56.490360Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.490407Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 2    
+2025-07-08T09:32:56.490413Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.490627Z TRACE ThreadId(10) wasmer_compiler_cranelift::translator::func_translator: translate(81 bytes, u0:0(i64 vmctx) system_v)
+2025-07-08T09:32:56.490698Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF instructions to optimize: 27    
+2025-07-08T09:32:56.490725Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF blocks to optimize: 6    
+2025-07-08T09:32:56.490748Z DEBUG ThreadId(10) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.490862Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 151, pure_inst_deduped: 81, skeleton_inst: 42, alias_analysis_removed: 1, new_inst: 8, union: 7, subsume: 1, remat: 32, rewrite_rule_invoked: 70, rewrite_depth_limit: 0, elaborate_visit_node: 159, elaborate_memoize_hit: 66, elaborate_memoize_miss: 93, elaborate_remat: 13, elaborate_licm_hoist: 1, elaborate_func: 1, elaborate_func_pre_insts: 215, elaborate_func_post_insts: 236, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.490885Z DEBUG ThreadId(10) cranelift_codegen::context: egraph stats: Stats { pure_inst: 12, pure_inst_deduped: 5, skeleton_inst: 15, alias_analysis_removed: 2, new_inst: 0, union: 0, subsume: 0, remat: 4, rewrite_rule_invoked: 7, rewrite_depth_limit: 0, elaborate_visit_node: 18, elaborate_memoize_hit: 6, elaborate_memoize_miss: 12, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 31, elaborate_func_post_insts: 31, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.490945Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 31    
+2025-07-08T09:32:56.490952Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 6    
+2025-07-08T09:32:56.490995Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 236    
+2025-07-08T09:32:56.491006Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 11    
+2025-07-08T09:32:56.491038Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 18    
+2025-07-08T09:32:56.491047Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 5    
+2025-07-08T09:32:56.491194Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 74    
+2025-07-08T09:32:56.491215Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 14    
+2025-07-08T09:32:56.491212Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(17 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.491255Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 8    
+2025-07-08T09:32:56.491263Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.491274Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.491319Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 2, pure_inst_deduped: 0, skeleton_inst: 5, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 2, rewrite_rule_invoked: 2, rewrite_depth_limit: 0, elaborate_visit_node: 9, elaborate_memoize_hit: 3, elaborate_memoize_miss: 6, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 8, elaborate_func_post_insts: 8, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.491366Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 8    
+2025-07-08T09:32:56.491374Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.491399Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 7    
+2025-07-08T09:32:56.491403Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.491551Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(21 bytes, u0:0(i64 vmctx, i32, i64, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.491599Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 8    
+2025-07-08T09:32:56.491605Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.491614Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.491634Z TRACE ThreadId(10) wasmer_compiler_cranelift::translator::func_translator: translate(139 bytes, u0:0(i64 vmctx, i32) system_v)
+2025-07-08T09:32:56.491648Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 2, pure_inst_deduped: 0, skeleton_inst: 5, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 2, rewrite_rule_invoked: 2, rewrite_depth_limit: 0, elaborate_visit_node: 11, elaborate_memoize_hit: 3, elaborate_memoize_miss: 8, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 8, elaborate_func_post_insts: 8, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.491673Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 8    
+2025-07-08T09:32:56.491677Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.491698Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 7    
+2025-07-08T09:32:56.491702Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.491717Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF instructions to optimize: 42    
+2025-07-08T09:32:56.491725Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.491745Z DEBUG ThreadId(10) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.491818Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(21 bytes, u0:0(i64 vmctx, i32, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.491840Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 8    
+2025-07-08T09:32:56.491844Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.491852Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.491884Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 2, pure_inst_deduped: 0, skeleton_inst: 5, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 2, rewrite_rule_invoked: 2, rewrite_depth_limit: 0, elaborate_visit_node: 11, elaborate_memoize_hit: 3, elaborate_memoize_miss: 8, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 8, elaborate_func_post_insts: 8, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.491904Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 8    
+2025-07-08T09:32:56.491907Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.491928Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 7    
+2025-07-08T09:32:56.491931Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.491940Z DEBUG ThreadId(10) cranelift_codegen::context: egraph stats: Stats { pure_inst: 30, pure_inst_deduped: 16, skeleton_inst: 14, alias_analysis_removed: 1, new_inst: 2, union: 0, subsume: 1, remat: 11, rewrite_rule_invoked: 14, rewrite_depth_limit: 0, elaborate_visit_node: 32, elaborate_memoize_hit: 13, elaborate_memoize_miss: 19, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 50, elaborate_func_post_insts: 50, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.492016Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 50    
+2025-07-08T09:32:56.492023Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.492028Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(11 bytes, u0:0(i64 vmctx, i32) system_v)
+2025-07-08T09:32:56.492045Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 5    
+2025-07-08T09:32:56.492049Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.492055Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.492073Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 4, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 5, elaborate_memoize_hit: 2, elaborate_memoize_miss: 3, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 5, elaborate_func_post_insts: 5, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.492116Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 5    
+2025-07-08T09:32:56.492121Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.492135Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 5    
+2025-07-08T09:32:56.492139Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.492167Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(57 bytes, u0:0(i64 vmctx, i32, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.492209Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 20    
+2025-07-08T09:32:56.492216Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.492217Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(3 bytes, u0:0(i64 vmctx) system_v)
+2025-07-08T09:32:56.492228Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 1    
+2025-07-08T09:32:56.492231Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.492227Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.492236Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.492247Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 1, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 0, elaborate_memoize_hit: 0, elaborate_memoize_miss: 0, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 1, elaborate_func_post_insts: 1, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.492259Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 1    
+2025-07-08T09:32:56.492263Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.492261Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 18    
+2025-07-08T09:32:56.492294Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 12, pure_inst_deduped: 2, skeleton_inst: 10, alias_analysis_removed: 1, new_inst: 2, union: 0, subsume: 1, remat: 7, rewrite_rule_invoked: 10, rewrite_depth_limit: 0, elaborate_visit_node: 23, elaborate_memoize_hit: 7, elaborate_memoize_miss: 16, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 25, elaborate_func_post_insts: 25, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.492300Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.492270Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 1    
+2025-07-08T09:32:56.492325Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.492334Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(102 bytes, u0:0(i64 vmctx, i32) -> i32 system_v)
+2025-07-08T09:32:56.492352Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 25    
+2025-07-08T09:32:56.492360Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.492363Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(78 bytes, u0:0(i64 vmctx, i32) -> i32 system_v)
+2025-07-08T09:32:56.492383Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 48    
+2025-07-08T09:32:56.492403Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 40    
+2025-07-08T09:32:56.492405Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 7    
+2025-07-08T09:32:56.492407Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 9    
+2025-07-08T09:32:56.492420Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.492425Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   3 formals, of which 0 const.    
+2025-07-08T09:32:56.492387Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 12    
+2025-07-08T09:32:56.492446Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.492542Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 29, pure_inst_deduped: 7, skeleton_inst: 12, alias_analysis_removed: 0, new_inst: 3, union: 1, subsume: 2, remat: 10, rewrite_rule_invoked: 22, rewrite_depth_limit: 0, elaborate_visit_node: 36, elaborate_memoize_hit: 6, elaborate_memoize_miss: 30, elaborate_remat: 1, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 44, elaborate_func_post_insts: 47, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.492595Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 47    
+2025-07-08T09:32:56.492594Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 36, pure_inst_deduped: 8, skeleton_inst: 17, alias_analysis_removed: 1, new_inst: 5, union: 1, subsume: 3, remat: 22, rewrite_rule_invoked: 28, rewrite_depth_limit: 0, elaborate_visit_node: 44, elaborate_memoize_hit: 13, elaborate_memoize_miss: 31, elaborate_remat: 2, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 58, elaborate_func_post_insts: 62, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.492621Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(320 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.492653Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 62    
+2025-07-08T09:32:56.492660Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 7    
+2025-07-08T09:32:56.492694Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 174    
+2025-07-08T09:32:56.492706Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 20    
+2025-07-08T09:32:56.492713Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 33    
+2025-07-08T09:32:56.492721Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 10    
+2025-07-08T09:32:56.492734Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   4 formals, of which 0 const.    
+2025-07-08T09:32:56.492732Z TRACE ThreadId(10) wasmer_compiler_cranelift::translator::func_translator: translate(143 bytes, u0:0(i64 vmctx) system_v)
+2025-07-08T09:32:56.492813Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF instructions to optimize: 67    
+2025-07-08T09:32:56.492821Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.492861Z DEBUG ThreadId(10) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.492980Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(59 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.493023Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 33    
+2025-07-08T09:32:56.493029Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 5    
+2025-07-08T09:32:56.493044Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.493059Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 131, pure_inst_deduped: 74, skeleton_inst: 48, alias_analysis_removed: 1, new_inst: 5, union: 1, subsume: 3, remat: 32, rewrite_rule_invoked: 57, rewrite_depth_limit: 0, elaborate_visit_node: 129, elaborate_memoize_hit: 47, elaborate_memoize_miss: 82, elaborate_remat: 7, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 198, elaborate_func_post_insts: 213, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.493158Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 213    
+2025-07-08T09:32:56.493203Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 20    
+2025-07-08T09:32:56.493224Z DEBUG ThreadId(10) cranelift_codegen::context: egraph stats: Stats { pure_inst: 50, pure_inst_deduped: 22, skeleton_inst: 24, alias_analysis_removed: 2, new_inst: 4, union: 1, subsume: 1, remat: 16, rewrite_rule_invoked: 28, rewrite_depth_limit: 0, elaborate_visit_node: 51, elaborate_memoize_hit: 22, elaborate_memoize_miss: 29, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 84, elaborate_func_post_insts: 84, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.493310Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 84    
+2025-07-08T09:32:56.493317Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 8    
+2025-07-08T09:32:56.493324Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 77    
+2025-07-08T09:32:56.493330Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 28    
+2025-07-08T09:32:56.493411Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 32    
+2025-07-08T09:32:56.493419Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 7    
+2025-07-08T09:32:56.493949Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(12 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.493967Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 3    
+2025-07-08T09:32:56.493970Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.493983Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.493998Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 3, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 4, elaborate_memoize_hit: 1, elaborate_memoize_miss: 3, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 3, elaborate_func_post_insts: 3, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.494012Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 3    
+2025-07-08T09:32:56.494014Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.494026Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 4    
+2025-07-08T09:32:56.494029Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.494030Z TRACE ThreadId(10) wasmer_compiler_cranelift::translator::func_translator: translate(119 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.494084Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(55 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.494124Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 20    
+2025-07-08T09:32:56.494127Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.494135Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.494142Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF instructions to optimize: 39    
+2025-07-08T09:32:56.494152Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.494171Z DEBUG ThreadId(10) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.494187Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 12, pure_inst_deduped: 2, skeleton_inst: 10, alias_analysis_removed: 1, new_inst: 2, union: 0, subsume: 1, remat: 7, rewrite_rule_invoked: 10, rewrite_depth_limit: 0, elaborate_visit_node: 22, elaborate_memoize_hit: 7, elaborate_memoize_miss: 15, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 25, elaborate_func_post_insts: 25, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.494208Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 25    
+2025-07-08T09:32:56.494210Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.494232Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 12    
+2025-07-08T09:32:56.494234Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.494354Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(88 bytes, u0:0(i64 vmctx, i32) -> i32 system_v)
+2025-07-08T09:32:56.494361Z DEBUG ThreadId(10) cranelift_codegen::context: egraph stats: Stats { pure_inst: 28, pure_inst_deduped: 12, skeleton_inst: 13, alias_analysis_removed: 1, new_inst: 2, union: 0, subsume: 1, remat: 12, rewrite_rule_invoked: 16, rewrite_depth_limit: 0, elaborate_visit_node: 32, elaborate_memoize_hit: 11, elaborate_memoize_miss: 21, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 46, elaborate_func_post_insts: 46, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.494383Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 43    
+2025-07-08T09:32:56.494395Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 6    
+2025-07-08T09:32:56.494407Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   3 formals, of which 0 const.    
+2025-07-08T09:32:56.494420Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 46    
+2025-07-08T09:32:56.494427Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.494493Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 16    
+2025-07-08T09:32:56.494500Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.494506Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 37, pure_inst_deduped: 12, skeleton_inst: 9, alias_analysis_removed: 0, new_inst: 3, union: 3, subsume: 2, remat: 12, rewrite_rule_invoked: 25, rewrite_depth_limit: 0, elaborate_visit_node: 35, elaborate_memoize_hit: 9, elaborate_memoize_miss: 26, elaborate_remat: 1, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 48, elaborate_func_post_insts: 49, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.494532Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 49    
+2025-07-08T09:32:56.494535Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 6    
+2025-07-08T09:32:56.494593Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 25    
+2025-07-08T09:32:56.494598Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 8    
+2025-07-08T09:32:56.494735Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(223 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.494780Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 107    
+2025-07-08T09:32:56.494783Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 5    
+2025-07-08T09:32:56.494798Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   2 formals, of which 0 const.    
+2025-07-08T09:32:56.494890Z TRACE ThreadId(10) wasmer_compiler_cranelift::translator::func_translator: translate(128 bytes, u0:0(i64 vmctx, i32) system_v)
+2025-07-08T09:32:56.494965Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF instructions to optimize: 45    
+2025-07-08T09:32:56.494973Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF blocks to optimize: 4    
+2025-07-08T09:32:56.494998Z DEBUG ThreadId(10) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.495065Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 121, pure_inst_deduped: 52, skeleton_inst: 25, alias_analysis_removed: 1, new_inst: 39, union: 6, subsume: 12, remat: 62, rewrite_rule_invoked: 67, rewrite_depth_limit: 2, elaborate_visit_node: 97, elaborate_memoize_hit: 37, elaborate_memoize_miss: 60, elaborate_remat: 3, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 146, elaborate_func_post_insts: 150, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.492600Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 9    
+2025-07-08T09:32:56.493160Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 22, pure_inst_deduped: 9, skeleton_inst: 11, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 10, rewrite_rule_invoked: 13, rewrite_depth_limit: 0, elaborate_visit_node: 27, elaborate_memoize_hit: 7, elaborate_memoize_miss: 20, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 37, elaborate_func_post_insts: 37, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.495151Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 37    
+2025-07-08T09:32:56.495156Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 5    
+2025-07-08T09:32:56.495152Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 29    
+2025-07-08T09:32:56.495161Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 10    
+2025-07-08T09:32:56.495185Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 19    
+2025-07-08T09:32:56.495189Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 7    
+2025-07-08T09:32:56.495269Z DEBUG ThreadId(10) cranelift_codegen::context: egraph stats: Stats { pure_inst: 35, pure_inst_deduped: 17, skeleton_inst: 14, alias_analysis_removed: 3, new_inst: 3, union: 1, subsume: 2, remat: 10, rewrite_rule_invoked: 18, rewrite_depth_limit: 0, elaborate_visit_node: 26, elaborate_memoize_hit: 8, elaborate_memoize_miss: 18, elaborate_remat: 1, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 55, elaborate_func_post_insts: 56, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.495329Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 56    
+2025-07-08T09:32:56.495336Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 4    
+2025-07-08T09:32:56.495400Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 18    
+2025-07-08T09:32:56.495407Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 4    
+2025-07-08T09:32:56.495408Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(2 bytes, u0:0(i64 vmctx) system_v)
+2025-07-08T09:32:56.495416Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(100 bytes, u0:0(i64 vmctx, i32, i64, i32) -> i64 system_v)
+2025-07-08T09:32:56.495424Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 2    
+2025-07-08T09:32:56.495428Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.495435Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.495448Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 42    
+2025-07-08T09:32:56.495448Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 2, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 0, elaborate_memoize_hit: 0, elaborate_memoize_miss: 0, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 2, elaborate_func_post_insts: 2, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.495453Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 5    
+2025-07-08T09:32:56.495485Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 2    
+2025-07-08T09:32:56.495489Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   2 formals, of which 0 const.    
+2025-07-08T09:32:56.495490Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.495503Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 2    
+2025-07-08T09:32:56.495506Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.495550Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(14 bytes, u0:0(i64 vmctx) system_v)
+2025-07-08T09:32:56.495592Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 4    
+2025-07-08T09:32:56.495597Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.495603Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.495617Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 4, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 2, elaborate_memoize_hit: 0, elaborate_memoize_miss: 2, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 4, elaborate_func_post_insts: 4, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.495632Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 4    
+2025-07-08T09:32:56.495632Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 36, pure_inst_deduped: 6, skeleton_inst: 14, alias_analysis_removed: 1, new_inst: 7, union: 4, subsume: 3, remat: 20, rewrite_rule_invoked: 30, rewrite_depth_limit: 0, elaborate_visit_node: 43, elaborate_memoize_hit: 11, elaborate_memoize_miss: 32, elaborate_remat: 1, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 53, elaborate_func_post_insts: 56, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.495635Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.495678Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 5    
+2025-07-08T09:32:56.495682Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.495684Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 56    
+2025-07-08T09:32:56.495689Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 5    
+2025-07-08T09:32:56.495725Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 24    
+2025-07-08T09:32:56.495729Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 5    
+2025-07-08T09:32:56.495775Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(17 bytes, u0:0(i64 vmctx, i32) system_v)
+2025-07-08T09:32:56.495785Z TRACE ThreadId(10) wasmer_compiler_cranelift::translator::func_translator: translate(10 bytes, u0:0(i64 vmctx, i32) -> i32 system_v)
+2025-07-08T09:32:56.495798Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 12    
+2025-07-08T09:32:56.495805Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.495812Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.495822Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF instructions to optimize: 3    
+2025-07-08T09:32:56.495829Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.495845Z DEBUG ThreadId(10) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.495862Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 10, pure_inst_deduped: 0, skeleton_inst: 3, alias_analysis_removed: 0, new_inst: 1, union: 0, subsume: 2, remat: 7, rewrite_rule_invoked: 10, rewrite_depth_limit: 0, elaborate_visit_node: 8, elaborate_memoize_hit: 0, elaborate_memoize_miss: 8, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 14, elaborate_func_post_insts: 14, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.495884Z DEBUG ThreadId(10) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 3, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 3, elaborate_memoize_hit: 1, elaborate_memoize_miss: 2, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 3, elaborate_func_post_insts: 3, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.495902Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 14    
+2025-07-08T09:32:56.495907Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.495916Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 3    
+2025-07-08T09:32:56.495922Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.495925Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 6    
+2025-07-08T09:32:56.495941Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.495951Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 150    
+2025-07-08T09:32:56.495951Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 4    
+2025-07-08T09:32:56.495974Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.495958Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 5    
+2025-07-08T09:32:56.496030Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(8 bytes, u0:0(i64 vmctx) -> i32 system_v)
+2025-07-08T09:32:56.496039Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 46    
+2025-07-08T09:32:56.496044Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 5    
+2025-07-08T09:32:56.496045Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 3    
+2025-07-08T09:32:56.496048Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.496056Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.496091Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 1, pure_inst_deduped: 0, skeleton_inst: 2, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 1, rewrite_rule_invoked: 1, rewrite_depth_limit: 0, elaborate_visit_node: 1, elaborate_memoize_hit: 0, elaborate_memoize_miss: 1, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 3, elaborate_func_post_insts: 3, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.496115Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 3    
+2025-07-08T09:32:56.496118Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.496130Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 3    
+2025-07-08T09:32:56.496134Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.496131Z TRACE ThreadId(10) wasmer_compiler_cranelift::translator::func_translator: translate(5368 bytes, u0:0(i64 vmctx, i32) -> i32 system_v)
+2025-07-08T09:32:56.496185Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(419 bytes, u0:0(i64 vmctx) system_v)
+2025-07-08T09:32:56.496289Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 383    
+2025-07-08T09:32:56.496302Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 26    
+2025-07-08T09:32:56.496356Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(3234 bytes, u0:0(i64 vmctx, i32, i32, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.496385Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 0 const.    
+2025-07-08T09:32:56.496899Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 1385    
+2025-07-08T09:32:56.496906Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 193    
+2025-07-08T09:32:56.497103Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   114 formals, of which 45 const.    
+2025-07-08T09:32:56.497371Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 268, pure_inst_deduped: 137, skeleton_inst: 144, alias_analysis_removed: 0, new_inst: 1, union: 0, subsume: 2, remat: 44, rewrite_rule_invoked: 131, rewrite_depth_limit: 0, elaborate_visit_node: 348, elaborate_memoize_hit: 155, elaborate_memoize_miss: 193, elaborate_remat: 18, elaborate_licm_hoist: 6, elaborate_func: 1, elaborate_func_pre_insts: 457, elaborate_func_post_insts: 526, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.497596Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 526    
+2025-07-08T09:32:56.497603Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 74    
+2025-07-08T09:32:56.497857Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 240    
+2025-07-08T09:32:56.497863Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 87    
+2025-07-08T09:32:56.498009Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF instructions to optimize: 2906    
+2025-07-08T09:32:56.498025Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF blocks to optimize: 251    
+2025-07-08T09:32:56.495921Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(17 bytes, u0:0(i64 vmctx, i32, i64, i32) -> i64 system_v)
+2025-07-08T09:32:56.498137Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 9    
+2025-07-08T09:32:56.498145Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.498156Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.498202Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 5, pure_inst_deduped: 0, skeleton_inst: 4, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 2, rewrite_rule_invoked: 5, rewrite_depth_limit: 0, elaborate_visit_node: 12, elaborate_memoize_hit: 2, elaborate_memoize_miss: 10, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 10, elaborate_func_post_insts: 10, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.498231Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 10    
+2025-07-08T09:32:56.498235Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.498257Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 7    
+2025-07-08T09:32:56.498261Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.498371Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(4 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.498386Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 2    
+2025-07-08T09:32:56.498399Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.498407Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.498422Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 2, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 1, elaborate_memoize_hit: 0, elaborate_memoize_miss: 1, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 2, elaborate_func_post_insts: 2, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.498437Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 2    
+2025-07-08T09:32:56.498441Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.498451Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 3    
+2025-07-08T09:32:56.498454Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.498517Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(12 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.498534Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 3    
+2025-07-08T09:32:56.498537Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.498544Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.498574Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 3, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 4, elaborate_memoize_hit: 1, elaborate_memoize_miss: 3, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 3, elaborate_func_post_insts: 3, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.498592Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 3    
+2025-07-08T09:32:56.498595Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.498609Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 4    
+2025-07-08T09:32:56.498612Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.498681Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(85 bytes, u0:0(i64 vmctx, i32) -> i32 system_v)
+2025-07-08T09:32:56.498718Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 43    
+2025-07-08T09:32:56.498722Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 4    
+2025-07-08T09:32:56.498735Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   2 formals, of which 1 const.    
+2025-07-08T09:32:56.498760Z DEBUG ThreadId(10) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   113 formals, of which 27 const.    
+2025-07-08T09:32:56.498866Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 37, pure_inst_deduped: 12, skeleton_inst: 9, alias_analysis_removed: 0, new_inst: 3, union: 3, subsume: 2, remat: 14, rewrite_rule_invoked: 25, rewrite_depth_limit: 0, elaborate_visit_node: 34, elaborate_memoize_hit: 9, elaborate_memoize_miss: 25, elaborate_remat: 1, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 49, elaborate_func_post_insts: 50, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.498910Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 50    
+2025-07-08T09:32:56.498915Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 4    
+2025-07-08T09:32:56.498955Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 20    
+2025-07-08T09:32:56.498959Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 5    
+2025-07-08T09:32:56.499132Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(345 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.499213Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 189    
+2025-07-08T09:32:56.499218Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 21    
+2025-07-08T09:32:56.499247Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   3 formals, of which 0 const.    
+2025-07-08T09:32:56.499687Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 154, pure_inst_deduped: 82, skeleton_inst: 37, alias_analysis_removed: 0, new_inst: 1, union: 0, subsume: 2, remat: 49, rewrite_rule_invoked: 72, rewrite_depth_limit: 0, elaborate_visit_node: 157, elaborate_memoize_hit: 26, elaborate_memoize_miss: 131, elaborate_remat: 3, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 207, elaborate_func_post_insts: 244, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.499781Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 244    
+2025-07-08T09:32:56.499786Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 21    
+2025-07-08T09:32:56.499891Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 90    
+2025-07-08T09:32:56.499895Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 24    
+2025-07-08T09:32:56.500389Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(24 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.500419Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 7    
+2025-07-08T09:32:56.500424Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 4    
+2025-07-08T09:32:56.500433Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.500463Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 2, pure_inst_deduped: 1, skeleton_inst: 5, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 1, rewrite_rule_invoked: 1, rewrite_depth_limit: 0, elaborate_visit_node: 7, elaborate_memoize_hit: 1, elaborate_memoize_miss: 6, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 7, elaborate_func_post_insts: 8, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.500485Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 8    
+2025-07-08T09:32:56.500488Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 4    
+2025-07-08T09:32:56.500509Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 9    
+2025-07-08T09:32:56.500513Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 4    
+2025-07-08T09:32:56.500623Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(143 bytes, u0:0(i64 vmctx, f64, i32) -> f64 system_v)
+2025-07-08T09:32:56.500669Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 51    
+2025-07-08T09:32:56.500674Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 8    
+2025-07-08T09:32:56.500699Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   2 formals, of which 0 const.    
+2025-07-08T09:32:56.500707Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 1290, pure_inst_deduped: 654, skeleton_inst: 335, alias_analysis_removed: 1, new_inst: 227, union: 55, subsume: 72, remat: 393, rewrite_rule_invoked: 625, rewrite_depth_limit: 11, elaborate_visit_node: 1474, elaborate_memoize_hit: 527, elaborate_memoize_miss: 947, elaborate_remat: 207, elaborate_licm_hoist: 52, elaborate_func: 1, elaborate_func_pre_insts: 1642, elaborate_func_post_insts: 2109, elaborate_best_cost_fixpoint_iters: 4 }    
+2025-07-08T09:32:56.500847Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 38, pure_inst_deduped: 11, skeleton_inst: 13, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 15, rewrite_rule_invoked: 27, rewrite_depth_limit: 0, elaborate_visit_node: 54, elaborate_memoize_hit: 7, elaborate_memoize_miss: 47, elaborate_remat: 2, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 55, elaborate_func_post_insts: 64, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.500891Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 64    
+2025-07-08T09:32:56.500895Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 8    
+2025-07-08T09:32:56.500962Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 35    
+2025-07-08T09:32:56.500968Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 9    
+2025-07-08T09:32:56.501195Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 2109    
+2025-07-08T09:32:56.501205Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 193    
+2025-07-08T09:32:56.501971Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 827    
+2025-07-08T09:32:56.501978Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 285    
+2025-07-08T09:32:56.505797Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(92 bytes, u0:0(i64 vmctx, i32) -> i32 system_v)
+2025-07-08T09:32:56.505852Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 74    
+2025-07-08T09:32:56.505858Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 4    
+2025-07-08T09:32:56.505874Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.506037Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 61, pure_inst_deduped: 32, skeleton_inst: 14, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 22, rewrite_rule_invoked: 29, rewrite_depth_limit: 0, elaborate_visit_node: 50, elaborate_memoize_hit: 19, elaborate_memoize_miss: 31, elaborate_remat: 2, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 85, elaborate_func_post_insts: 87, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.506095Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 87    
+2025-07-08T09:32:56.506103Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 4    
+2025-07-08T09:32:56.506155Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 25    
+2025-07-08T09:32:56.506159Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 4    
+2025-07-08T09:32:56.506320Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(244 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.506414Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 142    
+2025-07-08T09:32:56.506420Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 17    
+2025-07-08T09:32:56.506459Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   8 formals, of which 0 const.    
+2025-07-08T09:32:56.506833Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 104, pure_inst_deduped: 50, skeleton_inst: 51, alias_analysis_removed: 0, new_inst: 6, union: 2, subsume: 2, remat: 17, rewrite_rule_invoked: 54, rewrite_depth_limit: 0, elaborate_visit_node: 148, elaborate_memoize_hit: 52, elaborate_memoize_miss: 96, elaborate_remat: 6, elaborate_licm_hoist: 3, elaborate_func: 1, elaborate_func_pre_insts: 167, elaborate_func_post_insts: 181, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.506917Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 181    
+2025-07-08T09:32:56.506922Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 29    
+2025-07-08T09:32:56.507034Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 91    
+2025-07-08T09:32:56.507039Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 35    
+2025-07-08T09:32:56.507424Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(400 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.507527Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 239    
+2025-07-08T09:32:56.507533Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 16    
+2025-07-08T09:32:56.507593Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   7 formals, of which 0 const.    
+2025-07-08T09:32:56.508207Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 223, pure_inst_deduped: 123, skeleton_inst: 61, alias_analysis_removed: 1, new_inst: 41, union: 7, subsume: 12, remat: 81, rewrite_rule_invoked: 98, rewrite_depth_limit: 2, elaborate_visit_node: 189, elaborate_memoize_hit: 78, elaborate_memoize_miss: 111, elaborate_remat: 17, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 300, elaborate_func_post_insts: 327, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.508329Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 327    
+2025-07-08T09:32:56.508334Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 22    
+2025-07-08T09:32:56.508473Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 105    
+2025-07-08T09:32:56.508479Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 26    
+2025-07-08T09:32:56.509508Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(8971 bytes, u0:0(i64 vmctx, i32, i32, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.512754Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(563 bytes, u0:0(i64 vmctx, i32, i32, i32) system_v)
+2025-07-08T09:32:56.512842Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 350    
+2025-07-08T09:32:56.512847Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 21    
+2025-07-08T09:32:56.512893Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.513425Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 260, pure_inst_deduped: 188, skeleton_inst: 90, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 33, rewrite_rule_invoked: 72, rewrite_depth_limit: 0, elaborate_visit_node: 330, elaborate_memoize_hit: 102, elaborate_memoize_miss: 228, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 418, elaborate_func_post_insts: 521, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.513536Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 521    
+2025-07-08T09:32:56.513540Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 21    
+2025-07-08T09:32:56.513729Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 186    
+2025-07-08T09:32:56.513734Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 22    
+2025-07-08T09:32:56.514034Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(296 bytes, u0:0(i64 vmctx, i32, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.514153Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 150    
+2025-07-08T09:32:56.514166Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 21    
+2025-07-08T09:32:56.514211Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   8 formals, of which 1 const.    
+2025-07-08T09:32:56.514430Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(28 bytes, u0:0(i64 vmctx) system_v)
+2025-07-08T09:32:56.514446Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 5    
+2025-07-08T09:32:56.514449Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.514453Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.514471Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 2, pure_inst_deduped: 0, skeleton_inst: 3, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 2, rewrite_rule_invoked: 2, rewrite_depth_limit: 0, elaborate_visit_node: 4, elaborate_memoize_hit: 0, elaborate_memoize_miss: 4, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 5, elaborate_func_post_insts: 5, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.514484Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 5    
+2025-07-08T09:32:56.514487Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.514500Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 6    
+2025-07-08T09:32:56.514503Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.514599Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 106, pure_inst_deduped: 50, skeleton_inst: 56, alias_analysis_removed: 0, new_inst: 6, union: 2, subsume: 2, remat: 17, rewrite_rule_invoked: 56, rewrite_depth_limit: 0, elaborate_visit_node: 158, elaborate_memoize_hit: 59, elaborate_memoize_miss: 99, elaborate_remat: 6, elaborate_licm_hoist: 3, elaborate_func: 1, elaborate_func_pre_insts: 174, elaborate_func_post_insts: 191, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.514603Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(18 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.514622Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 4    
+2025-07-08T09:32:56.514624Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.514631Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.514649Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 1, pure_inst_deduped: 0, skeleton_inst: 3, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 1, rewrite_rule_invoked: 1, rewrite_depth_limit: 0, elaborate_visit_node: 5, elaborate_memoize_hit: 1, elaborate_memoize_miss: 4, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 4, elaborate_func_post_insts: 4, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.514671Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 4    
+2025-07-08T09:32:56.514675Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.514688Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 5    
+2025-07-08T09:32:56.514690Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.514693Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 191    
+2025-07-08T09:32:56.514698Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 33    
+2025-07-08T09:32:56.514768Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(53 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.514791Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 20    
+2025-07-08T09:32:56.514794Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.514803Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.514824Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 102    
+2025-07-08T09:32:56.514830Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 37    
+2025-07-08T09:32:56.514857Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 12, pure_inst_deduped: 2, skeleton_inst: 10, alias_analysis_removed: 1, new_inst: 2, union: 0, subsume: 1, remat: 7, rewrite_rule_invoked: 10, rewrite_depth_limit: 0, elaborate_visit_node: 21, elaborate_memoize_hit: 7, elaborate_memoize_miss: 14, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 25, elaborate_func_post_insts: 25, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.514889Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 25    
+2025-07-08T09:32:56.514891Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.514912Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 12    
+2025-07-08T09:32:56.514915Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.515026Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(374 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.515247Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 173    
+2025-07-08T09:32:56.515261Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 33    
+2025-07-08T09:32:56.515294Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   12 formals, of which 1 const.    
+2025-07-08T09:32:56.515760Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 152, pure_inst_deduped: 47, skeleton_inst: 40, alias_analysis_removed: 0, new_inst: 9, union: 6, subsume: 0, remat: 35, rewrite_rule_invoked: 104, rewrite_depth_limit: 1, elaborate_visit_node: 223, elaborate_memoize_hit: 70, elaborate_memoize_miss: 153, elaborate_remat: 43, elaborate_licm_hoist: 8, elaborate_func: 1, elaborate_func_pre_insts: 197, elaborate_func_post_insts: 267, elaborate_best_cost_fixpoint_iters: 4 }    
+2025-07-08T09:32:56.515858Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 267    
+2025-07-08T09:32:56.515862Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 33    
+2025-07-08T09:32:56.515987Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 142    
+2025-07-08T09:32:56.515990Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 51    
+2025-07-08T09:32:56.515995Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(36 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.516025Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 11    
+2025-07-08T09:32:56.516030Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.516039Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.516937Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(1006 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.517080Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 584    
+2025-07-08T09:32:56.517097Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 50    
+2025-07-08T09:32:56.517120Z DEBUG ThreadId(10) cranelift_codegen::context: egraph stats: Stats { pure_inst: 2652, pure_inst_deduped: 1534, skeleton_inst: 563, alias_analysis_removed: 1, new_inst: 279, union: 110, subsume: 68, remat: 504, rewrite_rule_invoked: 1096, rewrite_depth_limit: 22, elaborate_visit_node: 2549, elaborate_memoize_hit: 962, elaborate_memoize_miss: 1587, elaborate_remat: 95, elaborate_licm_hoist: 42, elaborate_func: 1, elaborate_func_pre_insts: 3418, elaborate_func_post_insts: 3916, elaborate_best_cost_fixpoint_iters: 6 }    
+2025-07-08T09:32:56.517156Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   36 formals, of which 1 const.    
+2025-07-08T09:32:56.518051Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 3454    
+2025-07-08T09:32:56.518061Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 602    
+2025-07-08T09:32:56.518289Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 479, pure_inst_deduped: 250, skeleton_inst: 118, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 119, rewrite_rule_invoked: 229, rewrite_depth_limit: 0, elaborate_visit_node: 617, elaborate_memoize_hit: 178, elaborate_memoize_miss: 439, elaborate_remat: 47, elaborate_licm_hoist: 6, elaborate_func: 1, elaborate_func_pre_insts: 665, elaborate_func_post_insts: 798, elaborate_best_cost_fixpoint_iters: 4 }    
+2025-07-08T09:32:56.518454Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 798    
+2025-07-08T09:32:56.518458Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 50    
+2025-07-08T09:32:56.518723Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 293    
+2025-07-08T09:32:56.518728Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 71    
+2025-07-08T09:32:56.518967Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1616 formals, of which 1145 const.    
+2025-07-08T09:32:56.519127Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 3916    
+2025-07-08T09:32:56.519152Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 251    
+2025-07-08T09:32:56.520597Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(392 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.520775Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 224    
+2025-07-08T09:32:56.520819Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 15    
+2025-07-08T09:32:56.520848Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   3 formals, of which 1 const.    
+2025-07-08T09:32:56.521000Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 10, pure_inst_deduped: 2, skeleton_inst: 4, alias_analysis_removed: 0, new_inst: 3, union: 4, subsume: 0, remat: 3, rewrite_rule_invoked: 8, rewrite_depth_limit: 0, elaborate_visit_node: 11, elaborate_memoize_hit: 3, elaborate_memoize_miss: 8, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 13, elaborate_func_post_insts: 13, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.521032Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 13    
+2025-07-08T09:32:56.521036Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.521064Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 10    
+2025-07-08T09:32:56.521068Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.521294Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(179 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.521348Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 206, pure_inst_deduped: 67, skeleton_inst: 42, alias_analysis_removed: 0, new_inst: 24, union: 2, subsume: 8, remat: 74, rewrite_rule_invoked: 139, rewrite_depth_limit: 0, elaborate_visit_node: 234, elaborate_memoize_hit: 74, elaborate_memoize_miss: 160, elaborate_remat: 18, elaborate_licm_hoist: 5, elaborate_func: 1, elaborate_func_pre_insts: 267, elaborate_func_post_insts: 298, elaborate_best_cost_fixpoint_iters: 4 }    
+2025-07-08T09:32:56.521368Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 111    
+2025-07-08T09:32:56.521374Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 12    
+2025-07-08T09:32:56.521408Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   3 formals, of which 0 const.    
+2025-07-08T09:32:56.521423Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 298    
+2025-07-08T09:32:56.521426Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 15    
+2025-07-08T09:32:56.521520Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 93    
+2025-07-08T09:32:56.521523Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 23    
+2025-07-08T09:32:56.521702Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 80, pure_inst_deduped: 33, skeleton_inst: 39, alias_analysis_removed: 1, new_inst: 4, union: 1, subsume: 1, remat: 25, rewrite_rule_invoked: 47, rewrite_depth_limit: 0, elaborate_visit_node: 97, elaborate_memoize_hit: 37, elaborate_memoize_miss: 60, elaborate_remat: 4, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 132, elaborate_func_post_insts: 138, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.521771Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 138    
+2025-07-08T09:32:56.521775Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 18    
+2025-07-08T09:32:56.521858Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 64    
+2025-07-08T09:32:56.521863Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 21    
+2025-07-08T09:32:56.521969Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(207 bytes, u0:0(i64 vmctx, i32) -> i32 system_v)
+2025-07-08T09:32:56.522018Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 99    
+2025-07-08T09:32:56.522022Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 20    
+2025-07-08T09:32:56.522044Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   7 formals, of which 1 const.    
+2025-07-08T09:32:56.522306Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 90, pure_inst_deduped: 25, skeleton_inst: 26, alias_analysis_removed: 0, new_inst: 10, union: 6, subsume: 1, remat: 29, rewrite_rule_invoked: 64, rewrite_depth_limit: 1, elaborate_visit_node: 119, elaborate_memoize_hit: 41, elaborate_memoize_miss: 78, elaborate_remat: 23, elaborate_licm_hoist: 5, elaborate_func: 1, elaborate_func_pre_insts: 119, elaborate_func_post_insts: 157, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.522370Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 157    
+2025-07-08T09:32:56.522373Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 20    
+2025-07-08T09:32:56.522441Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(2 bytes, u0:0(i64 vmctx) system_v)
+2025-07-08T09:32:56.522447Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 79    
+2025-07-08T09:32:56.522467Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 30    
+2025-07-08T09:32:56.522468Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 2    
+2025-07-08T09:32:56.522472Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.522479Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.522491Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 2, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 0, elaborate_memoize_hit: 0, elaborate_memoize_miss: 0, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 2, elaborate_func_post_insts: 2, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.522507Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 2    
+2025-07-08T09:32:56.522511Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.522520Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 2    
+2025-07-08T09:32:56.522523Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.522579Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(39 bytes, u0:0(i64 vmctx, i32) -> i32 system_v)
+2025-07-08T09:32:56.522606Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 15    
+2025-07-08T09:32:56.522610Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 4    
+2025-07-08T09:32:56.522621Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.522672Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 9, pure_inst_deduped: 1, skeleton_inst: 7, alias_analysis_removed: 0, new_inst: 1, union: 0, subsume: 2, remat: 6, rewrite_rule_invoked: 8, rewrite_depth_limit: 0, elaborate_visit_node: 11, elaborate_memoize_hit: 2, elaborate_memoize_miss: 9, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 17, elaborate_func_post_insts: 17, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.522706Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 17    
+2025-07-08T09:32:56.522710Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 4    
+2025-07-08T09:32:56.522736Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 12    
+2025-07-08T09:32:56.522740Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 4    
+2025-07-08T09:32:56.522895Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(13 bytes, u0:0(i64 vmctx, i32) -> i32 system_v)
+2025-07-08T09:32:56.522918Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 9    
+2025-07-08T09:32:56.522922Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.522931Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.522970Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 5, pure_inst_deduped: 0, skeleton_inst: 4, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 2, rewrite_rule_invoked: 5, rewrite_depth_limit: 0, elaborate_visit_node: 10, elaborate_memoize_hit: 2, elaborate_memoize_miss: 8, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 10, elaborate_func_post_insts: 10, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.522990Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 10    
+2025-07-08T09:32:56.522994Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.523014Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 7    
+2025-07-08T09:32:56.523010Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(26 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.523050Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 7    
+2025-07-08T09:32:56.523055Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.523062Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.523091Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 4, pure_inst_deduped: 1, skeleton_inst: 3, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 1, rewrite_rule_invoked: 3, rewrite_depth_limit: 0, elaborate_visit_node: 10, elaborate_memoize_hit: 2, elaborate_memoize_miss: 8, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 7, elaborate_func_post_insts: 7, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.523128Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 7    
+2025-07-08T09:32:56.523132Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.523151Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 8    
+2025-07-08T09:32:56.523154Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.523282Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(42 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.523307Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 19    
+2025-07-08T09:32:56.523310Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 5    
+2025-07-08T09:32:56.523334Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   2 formals, of which 1 const.    
+2025-07-08T09:32:56.523385Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 12, pure_inst_deduped: 2, skeleton_inst: 7, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 3, rewrite_rule_invoked: 10, rewrite_depth_limit: 0, elaborate_visit_node: 20, elaborate_memoize_hit: 3, elaborate_memoize_miss: 17, elaborate_remat: 1, elaborate_licm_hoist: 2, elaborate_func: 1, elaborate_func_pre_insts: 21, elaborate_func_post_insts: 23, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.523407Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 23    
+2025-07-08T09:32:56.523409Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 5    
+2025-07-08T09:32:56.523432Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 15    
+2025-07-08T09:32:56.523435Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 6    
+2025-07-08T09:32:56.523541Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(29 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.523580Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 9    
+2025-07-08T09:32:56.523584Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.523591Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.523622Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 6, pure_inst_deduped: 1, skeleton_inst: 3, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 2, rewrite_rule_invoked: 5, rewrite_depth_limit: 0, elaborate_visit_node: 12, elaborate_memoize_hit: 2, elaborate_memoize_miss: 10, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 9, elaborate_func_post_insts: 9, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.523627Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 1207    
+2025-07-08T09:32:56.523019Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.523640Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 9    
+2025-07-08T09:32:56.523668Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.523666Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 326    
+2025-07-08T09:32:56.523687Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 9    
+2025-07-08T09:32:56.523691Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.523811Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(47 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.523840Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 22    
+2025-07-08T09:32:56.523843Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 9    
+2025-07-08T09:32:56.523856Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   3 formals, of which 1 const.    
+2025-07-08T09:32:56.523925Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 13, pure_inst_deduped: 1, skeleton_inst: 10, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 5, rewrite_rule_invoked: 12, rewrite_depth_limit: 0, elaborate_visit_node: 24, elaborate_memoize_hit: 3, elaborate_memoize_miss: 21, elaborate_remat: 1, elaborate_licm_hoist: 1, elaborate_func: 1, elaborate_func_pre_insts: 24, elaborate_func_post_insts: 25, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.523957Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 25    
+2025-07-08T09:32:56.523960Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 9    
+2025-07-08T09:32:56.523984Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 21    
+2025-07-08T09:32:56.523987Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 11    
+2025-07-08T09:32:56.524120Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(154 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.524165Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 83    
+2025-07-08T09:32:56.524169Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 13    
+2025-07-08T09:32:56.524187Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   7 formals, of which 1 const.    
+2025-07-08T09:32:56.524351Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 63, pure_inst_deduped: 25, skeleton_inst: 22, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 27, rewrite_rule_invoked: 38, rewrite_depth_limit: 0, elaborate_visit_node: 79, elaborate_memoize_hit: 12, elaborate_memoize_miss: 67, elaborate_remat: 12, elaborate_licm_hoist: 13, elaborate_func: 1, elaborate_func_pre_insts: 94, elaborate_func_post_insts: 119, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.524393Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 119    
+2025-07-08T09:32:56.524395Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 13    
+2025-07-08T09:32:56.524438Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 44    
+2025-07-08T09:32:56.524441Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 18    
+2025-07-08T09:32:56.524682Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(10 bytes, u0:0(i64 vmctx, i32) system_v)
+2025-07-08T09:32:56.524697Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 3    
+2025-07-08T09:32:56.524700Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.524705Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.524717Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 3, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 2, elaborate_memoize_hit: 0, elaborate_memoize_miss: 2, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 3, elaborate_func_post_insts: 3, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.524730Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 3    
+2025-07-08T09:32:56.524732Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.524743Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 4    
+2025-07-08T09:32:56.524745Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.524795Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(1645 bytes, u0:0(i64 vmctx, i32) system_v)
+2025-07-08T09:32:56.525007Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 989    
+2025-07-08T09:32:56.525011Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 89    
+2025-07-08T09:32:56.525114Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   27 formals, of which 0 const.    
+2025-07-08T09:32:56.526209Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(113 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.526252Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 49    
+2025-07-08T09:32:56.526256Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 7    
+2025-07-08T09:32:56.526269Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   2 formals, of which 0 const.    
+2025-07-08T09:32:56.526389Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 40, pure_inst_deduped: 14, skeleton_inst: 17, alias_analysis_removed: 1, new_inst: 7, union: 2, subsume: 3, remat: 17, rewrite_rule_invoked: 26, rewrite_depth_limit: 0, elaborate_visit_node: 46, elaborate_memoize_hit: 11, elaborate_memoize_miss: 35, elaborate_remat: 2, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 61, elaborate_func_post_insts: 70, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.526422Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 70    
+2025-07-08T09:32:56.526425Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 7    
+2025-07-08T09:32:56.526460Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 27    
+2025-07-08T09:32:56.526464Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 7    
+2025-07-08T09:32:56.526671Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(28 bytes, u0:0(i64 vmctx) system_v)
+2025-07-08T09:32:56.526687Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 5    
+2025-07-08T09:32:56.526690Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.526694Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.526712Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 2, pure_inst_deduped: 0, skeleton_inst: 3, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 2, rewrite_rule_invoked: 2, rewrite_depth_limit: 0, elaborate_visit_node: 4, elaborate_memoize_hit: 0, elaborate_memoize_miss: 4, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 5, elaborate_func_post_insts: 5, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.526725Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 5    
+2025-07-08T09:32:56.526728Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.526742Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 6    
+2025-07-08T09:32:56.526744Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.526826Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(120 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.526864Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 70    
+2025-07-08T09:32:56.526867Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 10    
+2025-07-08T09:32:56.526892Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   3 formals, of which 0 const.    
+2025-07-08T09:32:56.527035Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 58, pure_inst_deduped: 32, skeleton_inst: 18, alias_analysis_removed: 0, new_inst: 6, union: 5, subsume: 2, remat: 14, rewrite_rule_invoked: 26, rewrite_depth_limit: 0, elaborate_visit_node: 49, elaborate_memoize_hit: 15, elaborate_memoize_miss: 34, elaborate_remat: 2, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 81, elaborate_func_post_insts: 88, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.527070Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 88    
+2025-07-08T09:32:56.527073Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 10    
+2025-07-08T09:32:56.527123Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 38    
+2025-07-08T09:32:56.527131Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 13    
+2025-07-08T09:32:56.527296Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(378 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.527362Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 195    
+2025-07-08T09:32:56.527365Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 30    
+2025-07-08T09:32:56.527392Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   3 formals, of which 0 const.    
+2025-07-08T09:32:56.527786Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 164, pure_inst_deduped: 73, skeleton_inst: 44, alias_analysis_removed: 0, new_inst: 7, union: 3, subsume: 2, remat: 40, rewrite_rule_invoked: 91, rewrite_depth_limit: 0, elaborate_visit_node: 184, elaborate_memoize_hit: 58, elaborate_memoize_miss: 126, elaborate_remat: 13, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 219, elaborate_func_post_insts: 258, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.527868Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 258    
+2025-07-08T09:32:56.527882Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 30    
+2025-07-08T09:32:56.527981Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 123    
+2025-07-08T09:32:56.527985Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 43    
+2025-07-08T09:32:56.528513Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(178 bytes, u0:0(i64 vmctx, i32, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.528558Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 88    
+2025-07-08T09:32:56.528583Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 5    
+2025-07-08T09:32:56.528608Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   2 formals, of which 0 const.    
+2025-07-08T09:32:56.530090Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 863, pure_inst_deduped: 492, skeleton_inst: 200, alias_analysis_removed: 0, new_inst: 59, union: 23, subsume: 14, remat: 160, rewrite_rule_invoked: 367, rewrite_depth_limit: 4, elaborate_visit_node: 902, elaborate_memoize_hit: 354, elaborate_memoize_miss: 548, elaborate_remat: 68, elaborate_licm_hoist: 9, elaborate_func: 1, elaborate_func_pre_insts: 1154, elaborate_func_post_insts: 1385, elaborate_best_cost_fixpoint_iters: 4 }    
+2025-07-08T09:32:56.530363Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 1385    
+2025-07-08T09:32:56.530368Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 89    
+2025-07-08T09:32:56.530778Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 427    
+2025-07-08T09:32:56.530785Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 114    
+2025-07-08T09:32:56.530985Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 74, pure_inst_deduped: 25, skeleton_inst: 21, alias_analysis_removed: 1, new_inst: 7, union: 5, subsume: 2, remat: 33, rewrite_rule_invoked: 49, rewrite_depth_limit: 0, elaborate_visit_node: 83, elaborate_memoize_hit: 28, elaborate_memoize_miss: 55, elaborate_remat: 3, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 104, elaborate_func_post_insts: 108, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.531030Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 108    
+2025-07-08T09:32:56.531033Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 5    
+2025-07-08T09:32:56.531107Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 39    
+2025-07-08T09:32:56.531116Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 5    
+2025-07-08T09:32:56.531448Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(182 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.531494Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 115    
+2025-07-08T09:32:56.531498Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 6    
+2025-07-08T09:32:56.531517Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   4 formals, of which 1 const.    
+2025-07-08T09:32:56.531770Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 98, pure_inst_deduped: 61, skeleton_inst: 25, alias_analysis_removed: 0, new_inst: 6, union: 8, subsume: 0, remat: 11, rewrite_rule_invoked: 37, rewrite_depth_limit: 0, elaborate_visit_node: 81, elaborate_memoize_hit: 41, elaborate_memoize_miss: 40, elaborate_remat: 8, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 138, elaborate_func_post_insts: 145, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.531816Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 145    
+2025-07-08T09:32:56.531819Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 6    
+2025-07-08T09:32:56.531886Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 43    
+2025-07-08T09:32:56.531890Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 8    
+2025-07-08T09:32:56.532242Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(213 bytes, u0:0(i64 vmctx) -> i32 system_v)
+2025-07-08T09:32:56.532288Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 71    
+2025-07-08T09:32:56.532292Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 12    
+2025-07-08T09:32:56.532304Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.532439Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 47, pure_inst_deduped: 16, skeleton_inst: 33, alias_analysis_removed: 1, new_inst: 6, union: 2, subsume: 1, remat: 22, rewrite_rule_invoked: 31, rewrite_depth_limit: 0, elaborate_visit_node: 71, elaborate_memoize_hit: 27, elaborate_memoize_miss: 44, elaborate_remat: 5, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 85, elaborate_func_post_insts: 96, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.532479Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 96    
+2025-07-08T09:32:56.532490Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 12    
+2025-07-08T09:32:56.532541Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 51    
+2025-07-08T09:32:56.532545Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 11    
+2025-07-08T09:32:56.532959Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(17 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.532981Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 8    
+2025-07-08T09:32:56.532984Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.532991Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.533016Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 2, pure_inst_deduped: 0, skeleton_inst: 5, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 2, rewrite_rule_invoked: 2, rewrite_depth_limit: 0, elaborate_visit_node: 9, elaborate_memoize_hit: 3, elaborate_memoize_miss: 6, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 8, elaborate_func_post_insts: 8, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.533032Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 8    
+2025-07-08T09:32:56.533035Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.533051Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 7    
+2025-07-08T09:32:56.533054Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.535006Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(107 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.535050Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 43    
+2025-07-08T09:32:56.535054Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 9    
+2025-07-08T09:32:56.535067Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   2 formals, of which 1 const.    
+2025-07-08T09:32:56.535201Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 41, pure_inst_deduped: 6, skeleton_inst: 12, alias_analysis_removed: 0, new_inst: 8, union: 6, subsume: 3, remat: 9, rewrite_rule_invoked: 35, rewrite_depth_limit: 0, elaborate_visit_node: 41, elaborate_memoize_hit: 8, elaborate_memoize_miss: 33, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 53, elaborate_func_post_insts: 54, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.535248Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 54    
+2025-07-08T09:32:56.535251Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 9    
+2025-07-08T09:32:56.535326Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 30    
+2025-07-08T09:32:56.535331Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 12    
+2025-07-08T09:32:56.535693Z TRACE ThreadId(12) wasmer_compiler_cranelift::translator::func_translator: translate(92 bytes, u0:0(i64 vmctx, i32) -> i64 system_v)
+2025-07-08T09:32:56.535729Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 42    
+2025-07-08T09:32:56.535733Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 4    
+2025-07-08T09:32:56.535744Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.535846Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 32, pure_inst_deduped: 12, skeleton_inst: 15, alias_analysis_removed: 1, new_inst: 4, union: 1, subsume: 1, remat: 13, rewrite_rule_invoked: 20, rewrite_depth_limit: 0, elaborate_visit_node: 36, elaborate_memoize_hit: 14, elaborate_memoize_miss: 22, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 52, elaborate_func_post_insts: 52, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.535886Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 52    
+2025-07-08T09:32:56.535889Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 4    
+2025-07-08T09:32:56.535920Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 24    
+2025-07-08T09:32:56.535924Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 5    
+2025-07-08T09:32:56.536159Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(17 bytes, u0:0(i64 vmctx, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.536182Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 8    
+2025-07-08T09:32:56.536185Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.536192Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.536216Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 2, pure_inst_deduped: 0, skeleton_inst: 5, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 2, rewrite_rule_invoked: 2, rewrite_depth_limit: 0, elaborate_visit_node: 9, elaborate_memoize_hit: 3, elaborate_memoize_miss: 6, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 8, elaborate_func_post_insts: 8, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.536232Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 8    
+2025-07-08T09:32:56.536235Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.536251Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 7    
+2025-07-08T09:32:56.536253Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.536330Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(19 bytes, u0:0(i64 vmctx, i32, i64, i32) -> i32 system_v)
+2025-07-08T09:32:56.536347Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 8    
+2025-07-08T09:32:56.536349Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.536367Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.536419Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 2, pure_inst_deduped: 0, skeleton_inst: 5, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 2, rewrite_rule_invoked: 2, rewrite_depth_limit: 0, elaborate_visit_node: 10, elaborate_memoize_hit: 3, elaborate_memoize_miss: 7, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 8, elaborate_func_post_insts: 8, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.536446Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 8    
+2025-07-08T09:32:56.536453Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.536476Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 7    
+2025-07-08T09:32:56.536489Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.536659Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(15 bytes, u0:0(i64 vmctx, i32) -> i32 system_v)
+2025-07-08T09:32:56.536703Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 8    
+2025-07-08T09:32:56.536707Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.536726Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   1 formals, of which 1 const.    
+2025-07-08T09:32:56.536753Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 2, pure_inst_deduped: 0, skeleton_inst: 5, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 2, rewrite_rule_invoked: 2, rewrite_depth_limit: 0, elaborate_visit_node: 8, elaborate_memoize_hit: 3, elaborate_memoize_miss: 5, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 8, elaborate_func_post_insts: 8, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.536780Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 8    
+2025-07-08T09:32:56.536783Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.536799Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 7    
+2025-07-08T09:32:56.536802Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 2    
+2025-07-08T09:32:56.536879Z TRACE ThreadId(11) wasmer_compiler_cranelift::translator::func_translator: translate(11 bytes, u0:0(i64 vmctx, i32) system_v)
+2025-07-08T09:32:56.536891Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 2    
+2025-07-08T09:32:56.536893Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 2    
+2025-07-08T09:32:56.536897Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.536906Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 2, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 2, elaborate_memoize_hit: 0, elaborate_memoize_miss: 2, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 2, elaborate_func_post_insts: 2, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.536917Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 2    
+2025-07-08T09:32:56.536919Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 2    
+2025-07-08T09:32:56.536927Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 3    
+2025-07-08T09:32:56.536930Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.543177Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 3686, pure_inst_deduped: 1839, skeleton_inst: 885, alias_analysis_removed: 1, new_inst: 1080, union: 343, subsume: 250, remat: 686, rewrite_rule_invoked: 1805, rewrite_depth_limit: 42, elaborate_visit_node: 4553, elaborate_memoize_hit: 1515, elaborate_memoize_miss: 3038, elaborate_remat: 594, elaborate_licm_hoist: 116, elaborate_func: 1, elaborate_func_pre_insts: 4206, elaborate_func_post_insts: 5471, elaborate_best_cost_fixpoint_iters: 5 }    
+2025-07-08T09:32:56.544466Z TRACE ThreadId(10) wasmer_compiler_cranelift::translator::func_translator: translate(1052 bytes, u0:0(i64 vmctx, i32, i32, i32) -> i32 system_v)
+2025-07-08T09:32:56.544601Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 5471    
+2025-07-08T09:32:56.544617Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 602    
+2025-07-08T09:32:56.544868Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF instructions to optimize: 643    
+2025-07-08T09:32:56.544881Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF blocks to optimize: 49    
+2025-07-08T09:32:56.545028Z DEBUG ThreadId(10) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   13 formals, of which 1 const.    
+2025-07-08T09:32:56.547464Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 2556    
+2025-07-08T09:32:56.547478Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 886    
+2025-07-08T09:32:56.548864Z DEBUG ThreadId(10) cranelift_codegen::context: egraph stats: Stats { pure_inst: 643, pure_inst_deduped: 359, skeleton_inst: 123, alias_analysis_removed: 0, new_inst: 117, union: 32, subsume: 26, remat: 114, rewrite_rule_invoked: 277, rewrite_depth_limit: 7, elaborate_visit_node: 579, elaborate_memoize_hit: 224, elaborate_memoize_miss: 355, elaborate_remat: 30, elaborate_licm_hoist: 6, elaborate_func: 1, elaborate_func_pre_insts: 786, elaborate_func_post_insts: 912, elaborate_best_cost_fixpoint_iters: 4 }    
+2025-07-08T09:32:56.549355Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 912    
+2025-07-08T09:32:56.549372Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 49    
+2025-07-08T09:32:56.550035Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 257    
+2025-07-08T09:32:56.550047Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 59    
+2025-07-08T09:32:56.588966Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(563 bytes, u0:0(i64 vmctx, i32, i32, i32) system_v)
+2025-07-08T09:32:56.589065Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 350    
+2025-07-08T09:32:56.589070Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 21    
+2025-07-08T09:32:56.589107Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.589686Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 260, pure_inst_deduped: 188, skeleton_inst: 90, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 33, rewrite_rule_invoked: 72, rewrite_depth_limit: 0, elaborate_visit_node: 330, elaborate_memoize_hit: 102, elaborate_memoize_miss: 228, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 418, elaborate_func_post_insts: 521, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.589799Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 521    
+2025-07-08T09:32:56.589802Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 21    
+2025-07-08T09:32:56.589986Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 186    
+2025-07-08T09:32:56.589990Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 22    
+2025-07-08T09:32:56.591389Z TRACE ThreadId(13) wasmer_compiler_cranelift::translator::func_translator: translate(158 bytes, u0:0(i64 vmctx, i32, i32, i32, i32, i32) system_v)
+2025-07-08T09:32:56.591442Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 55    
+2025-07-08T09:32:56.591447Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 13    
+2025-07-08T09:32:56.591466Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 2 iters.   5 formals, of which 3 const.    
+2025-07-08T09:32:56.591639Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 36, pure_inst_deduped: 10, skeleton_inst: 24, alias_analysis_removed: 1, new_inst: 5, union: 4, subsume: 1, remat: 13, rewrite_rule_invoked: 26, rewrite_depth_limit: 0, elaborate_visit_node: 62, elaborate_memoize_hit: 18, elaborate_memoize_miss: 44, elaborate_remat: 7, elaborate_licm_hoist: 6, elaborate_func: 1, elaborate_func_pre_insts: 63, elaborate_func_post_insts: 78, elaborate_best_cost_fixpoint_iters: 3 }    
+2025-07-08T09:32:56.591685Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 78    
+2025-07-08T09:32:56.591688Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 13    
+2025-07-08T09:32:56.591743Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 51    
+2025-07-08T09:32:56.591747Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 19    
+2025-07-08T09:32:56.592699Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 5    
+2025-07-08T09:32:56.592700Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 7    
+2025-07-08T09:32:56.592734Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.592716Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.592747Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.592748Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.592770Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 5, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 8, elaborate_memoize_hit: 3, elaborate_memoize_miss: 5, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 5, elaborate_func_post_insts: 5, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.592793Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 5    
+2025-07-08T09:32:56.592796Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.592792Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 7, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 12, elaborate_memoize_hit: 5, elaborate_memoize_miss: 7, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 7, elaborate_func_post_insts: 7, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.592814Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 6    
+2025-07-08T09:32:56.592818Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.592838Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 7    
+2025-07-08T09:32:56.592844Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.592891Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 8    
+2025-07-08T09:32:56.592902Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.592966Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 8    
+2025-07-08T09:32:56.592973Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.592997Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.593029Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 8, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 14, elaborate_memoize_hit: 6, elaborate_memoize_miss: 8, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 8, elaborate_func_post_insts: 8, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.593044Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 8    
+2025-07-08T09:32:56.593047Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.593062Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 9    
+2025-07-08T09:32:56.593064Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.593158Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 2    
+2025-07-08T09:32:56.593183Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.593190Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.593196Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 5    
+2025-07-08T09:32:56.593202Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.593206Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.593205Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 2, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 2, elaborate_memoize_hit: 0, elaborate_memoize_miss: 2, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 2, elaborate_func_post_insts: 2, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.593222Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 5, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 8, elaborate_memoize_hit: 3, elaborate_memoize_miss: 5, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 5, elaborate_func_post_insts: 5, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.593225Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 2    
+2025-07-08T09:32:56.593230Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.593235Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 5    
+2025-07-08T09:32:56.593238Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.593242Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 3    
+2025-07-08T09:32:56.593247Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.593249Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 6    
+2025-07-08T09:32:56.593252Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.593315Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 4    
+2025-07-08T09:32:56.593324Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.593329Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.593345Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 7    
+2025-07-08T09:32:56.593351Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.593349Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 4, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 6, elaborate_memoize_hit: 2, elaborate_memoize_miss: 4, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 4, elaborate_func_post_insts: 4, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.593355Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.593368Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 4    
+2025-07-08T09:32:56.593373Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.593374Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 7, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 12, elaborate_memoize_hit: 5, elaborate_memoize_miss: 7, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 7, elaborate_func_post_insts: 7, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.593387Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 7    
+2025-07-08T09:32:56.593390Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.593390Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 5    
+2025-07-08T09:32:56.593395Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.593402Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 8    
+2025-07-08T09:32:56.593404Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.593493Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 3    
+2025-07-08T09:32:56.593499Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.593503Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.593514Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 3, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 4, elaborate_memoize_hit: 1, elaborate_memoize_miss: 3, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 3, elaborate_func_post_insts: 3, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.593525Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 3    
+2025-07-08T09:32:56.593528Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.593537Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 4    
+2025-07-08T09:32:56.593545Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.593593Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 5    
+2025-07-08T09:32:56.593605Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.593612Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.593638Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 5, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 8, elaborate_memoize_hit: 3, elaborate_memoize_miss: 5, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 5, elaborate_func_post_insts: 5, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.593641Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 4    
+2025-07-08T09:32:56.593649Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.593654Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.593668Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 4, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 6, elaborate_memoize_hit: 2, elaborate_memoize_miss: 4, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 4, elaborate_func_post_insts: 4, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.593673Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 5    
+2025-07-08T09:32:56.593679Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.593681Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 4    
+2025-07-08T09:32:56.593684Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.593696Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 5    
+2025-07-08T09:32:56.593699Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.593699Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 6    
+2025-07-08T09:32:56.593705Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.593784Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 7    
+2025-07-08T09:32:56.593790Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.593794Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.593813Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 7, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 12, elaborate_memoize_hit: 5, elaborate_memoize_miss: 7, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 7, elaborate_func_post_insts: 7, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.593827Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 7    
+2025-07-08T09:32:56.593829Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.593849Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 8    
+2025-07-08T09:32:56.593852Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.593863Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 6    
+2025-07-08T09:32:56.593879Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.593885Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.593909Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 6, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 10, elaborate_memoize_hit: 4, elaborate_memoize_miss: 6, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 6, elaborate_func_post_insts: 6, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.593928Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 6    
+2025-07-08T09:32:56.593933Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.593952Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 7    
+2025-07-08T09:32:56.593956Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.593967Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF instructions to optimize: 6    
+2025-07-08T09:32:56.593973Z DEBUG ThreadId(13) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.593976Z DEBUG ThreadId(13) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.593993Z DEBUG ThreadId(13) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 6, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 10, elaborate_memoize_hit: 4, elaborate_memoize_miss: 6, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 6, elaborate_func_post_insts: 6, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.594006Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 6    
+2025-07-08T09:32:56.594008Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.594020Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 7    
+2025-07-08T09:32:56.594022Z DEBUG ThreadId(13) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.594148Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 6    
+2025-07-08T09:32:56.594164Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.594171Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.594195Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 6, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 10, elaborate_memoize_hit: 4, elaborate_memoize_miss: 6, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 6, elaborate_func_post_insts: 6, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.594230Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 6    
+2025-07-08T09:32:56.594236Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.594255Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 7    
+2025-07-08T09:32:56.594260Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.594283Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF instructions to optimize: 3    
+2025-07-08T09:32:56.594290Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.594296Z DEBUG ThreadId(10) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.594310Z DEBUG ThreadId(10) cranelift_codegen::context: egraph stats: Stats { pure_inst: 0, pure_inst_deduped: 0, skeleton_inst: 3, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 0, rewrite_depth_limit: 0, elaborate_visit_node: 4, elaborate_memoize_hit: 1, elaborate_memoize_miss: 3, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 3, elaborate_func_post_insts: 3, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.594331Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 3    
+2025-07-08T09:32:56.594334Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.594345Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 4    
+2025-07-08T09:32:56.594348Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.594591Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF instructions to optimize: 7    
+2025-07-08T09:32:56.594597Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.594602Z DEBUG ThreadId(10) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.594617Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 7    
+2025-07-08T09:32:56.594638Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.594645Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.594648Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 9    
+2025-07-08T09:32:56.594653Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.594657Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.594678Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 1, pure_inst_deduped: 0, skeleton_inst: 6, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 1, rewrite_depth_limit: 0, elaborate_visit_node: 10, elaborate_memoize_hit: 5, elaborate_memoize_miss: 5, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 7, elaborate_func_post_insts: 7, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.594623Z DEBUG ThreadId(10) cranelift_codegen::context: egraph stats: Stats { pure_inst: 1, pure_inst_deduped: 0, skeleton_inst: 6, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 1, rewrite_depth_limit: 0, elaborate_visit_node: 10, elaborate_memoize_hit: 5, elaborate_memoize_miss: 5, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 7, elaborate_func_post_insts: 7, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.594680Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 1, pure_inst_deduped: 0, skeleton_inst: 8, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 1, rewrite_depth_limit: 0, elaborate_visit_node: 14, elaborate_memoize_hit: 7, elaborate_memoize_miss: 7, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 9, elaborate_func_post_insts: 9, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.594717Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 7    
+2025-07-08T09:32:56.594725Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.594732Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 9    
+2025-07-08T09:32:56.594737Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.594747Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 8    
+2025-07-08T09:32:56.594752Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.594755Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 10    
+2025-07-08T09:32:56.594759Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.594858Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 9    
+2025-07-08T09:32:56.594867Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.594871Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF instructions to optimize: 5    
+2025-07-08T09:32:56.594873Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.594897Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 7    
+2025-07-08T09:32:56.594901Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.594920Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 1, pure_inst_deduped: 0, skeleton_inst: 8, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 1, rewrite_depth_limit: 0, elaborate_visit_node: 14, elaborate_memoize_hit: 7, elaborate_memoize_miss: 7, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 9, elaborate_func_post_insts: 9, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.594925Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 8    
+2025-07-08T09:32:56.594931Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.594944Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 9    
+2025-07-08T09:32:56.594949Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.594970Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 10    
+2025-07-08T09:32:56.594975Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.595007Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF instructions to optimize: 7    
+2025-07-08T09:32:56.595012Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.595016Z DEBUG ThreadId(10) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.595036Z DEBUG ThreadId(10) cranelift_codegen::context: egraph stats: Stats { pure_inst: 1, pure_inst_deduped: 0, skeleton_inst: 6, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 1, rewrite_depth_limit: 0, elaborate_visit_node: 10, elaborate_memoize_hit: 5, elaborate_memoize_miss: 5, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 7, elaborate_func_post_insts: 7, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.595057Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 7    
+2025-07-08T09:32:56.595060Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.595074Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 8    
+2025-07-08T09:32:56.595076Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.595112Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF instructions to optimize: 8    
+2025-07-08T09:32:56.595128Z DEBUG ThreadId(12) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.595135Z DEBUG ThreadId(12) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.595164Z DEBUG ThreadId(12) cranelift_codegen::context: egraph stats: Stats { pure_inst: 1, pure_inst_deduped: 0, skeleton_inst: 7, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 1, rewrite_depth_limit: 0, elaborate_visit_node: 12, elaborate_memoize_hit: 6, elaborate_memoize_miss: 6, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 8, elaborate_func_post_insts: 8, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.595181Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF instructions to optimize: 6    
+2025-07-08T09:32:56.595188Z DEBUG ThreadId(10) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.595190Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 8    
+2025-07-08T09:32:56.595207Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.594877Z DEBUG ThreadId(11) cranelift_codegen::context: Number of CLIF blocks to optimize: 1    
+2025-07-08T09:32:56.595215Z DEBUG ThreadId(11) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.595229Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 9    
+2025-07-08T09:32:56.595231Z DEBUG ThreadId(11) cranelift_codegen::context: egraph stats: Stats { pure_inst: 1, pure_inst_deduped: 0, skeleton_inst: 4, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 1, rewrite_depth_limit: 0, elaborate_visit_node: 6, elaborate_memoize_hit: 2, elaborate_memoize_miss: 4, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 5, elaborate_func_post_insts: 5, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.595234Z DEBUG ThreadId(12) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.595246Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 5    
+2025-07-08T09:32:56.595249Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.595260Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 6    
+2025-07-08T09:32:56.595262Z DEBUG ThreadId(11) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.595192Z DEBUG ThreadId(10) cranelift_codegen::remove_constant_phis: do_remove_constant_phis: done, 1 iters.   0 formals, of which 0 const.    
+2025-07-08T09:32:56.595390Z DEBUG ThreadId(10) cranelift_codegen::context: egraph stats: Stats { pure_inst: 1, pure_inst_deduped: 0, skeleton_inst: 5, alias_analysis_removed: 0, new_inst: 0, union: 0, subsume: 0, remat: 0, rewrite_rule_invoked: 1, rewrite_depth_limit: 0, elaborate_visit_node: 8, elaborate_memoize_hit: 4, elaborate_memoize_miss: 4, elaborate_remat: 0, elaborate_licm_hoist: 0, elaborate_func: 1, elaborate_func_pre_insts: 6, elaborate_func_post_insts: 6, elaborate_best_cost_fixpoint_iters: 2 }    
+2025-07-08T09:32:56.595405Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF instructions to lower: 6    
+2025-07-08T09:32:56.595408Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of CLIF blocks to lower: 1    
+2025-07-08T09:32:56.595420Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode instructions: 7    
+2025-07-08T09:32:56.595422Z DEBUG ThreadId(10) cranelift_codegen::machinst::compile: Number of lowered vcode blocks: 1    
+2025-07-08T09:32:56.595901Z DEBUG ThreadId(01) wasmer_run:resolve_target:from_file:load_module:save: wasmer_wasix::runtime::module_cache::shared: close time.busy=6.97µs time.idle=3.77µs key=D6817F16B5412E24
+2025-07-08T09:32:56.598751Z DEBUG ThreadId(05) wasmer_wasix::runtime::module_cache::filesystem: Saved to disk path=/home/rising/.wasmer/cache/compiled/cranelift-v10/D6817F16B5412E24.bin
+2025-07-08T09:32:56.598839Z DEBUG ThreadId(01) wasmer_run:resolve_target:from_file:load_module:save: wasmer_wasix::runtime::module_cache::filesystem: close time.busy=28.3µs time.idle=2.88ms key=D6817F16B5412E24
+2025-07-08T09:32:56.598878Z DEBUG ThreadId(01) wasmer_run:resolve_target:from_file:load_module: wasmer_wasix::runtime: close time.busy=109ms time.idle=3.30ms
+2025-07-08T09:32:56.598961Z DEBUG ThreadId(01) wasmer_run:resolve_target:from_file: wasmer_cli::commands::run: close time.busy=113ms time.idle=1.33µs
+2025-07-08T09:32:56.598974Z DEBUG ThreadId(01) wasmer_run:resolve_target: wasmer_cli::commands::run: close time.busy=113ms time.idle=1.54µs
+2025-07-08T09:32:56.599036Z DEBUG ThreadId(01) wasmer_run:execute_wasm:execute_wasi_module:load_injected_packages: wasmer_cli::commands::run: close time.busy=413ns time.idle=1.16µs
+2025-07-08T09:32:56.599206Z DEBUG ThreadId(01) wasmer_run:execute_wasm:execute_wasi_module:prepare_webc_env: wasmer_wasix::runners::wasi_common: Mounting guest=/home
+2025-07-08T09:32:56.599260Z DEBUG ThreadId(01) wasmer_run:execute_wasm:execute_wasi_module:prepare_webc_env: wasmer_wasix::runners::wasi: close time.busy=117µs time.idle=1.88µs
+2025-07-08T09:32:56.610919Z DEBUG ThreadId(01) wasmer_run:execute_wasm:execute_wasi_module: wasmer_wasix::fs: Initializing WASI filesystem
+2025-07-08T09:32:56.610960Z TRACE ThreadId(01) wasmer_run:execute_wasm:execute_wasi_module: wasmer_wasix::fs: acquiring handle for InodeGuard ino=10 new_count=1
+2025-07-08T09:32:56.610975Z TRACE ThreadId(01) wasmer_run:execute_wasm:execute_wasi_module: wasmer_wasix::fs: acquiring handle for InodeGuard ino=11 new_count=1
+2025-07-08T09:32:56.610984Z TRACE ThreadId(01) wasmer_run:execute_wasm:execute_wasi_module: wasmer_wasix::fs: acquiring handle for InodeGuard ino=12 new_count=1
+2025-07-08T09:32:56.610991Z TRACE ThreadId(01) wasmer_run:execute_wasm:execute_wasi_module: wasmer_wasix::fs: acquiring handle for InodeGuard ino=13 new_count=1
+2025-07-08T09:32:56.611001Z DEBUG ThreadId(01) wasmer_run:execute_wasm:execute_wasi_module: wasmer_wasix::fs: Attempting to preopen /home with alias Some(".")
+2025-07-08T09:32:56.611021Z TRACE ThreadId(01) wasmer_run:execute_wasm:execute_wasi_module: wasmer_wasix::fs: acquiring handle for InodeGuard ino=12781307830597812232 new_count=1
+2025-07-08T09:32:56.611037Z DEBUG ThreadId(01) wasmer_run:execute_wasm:execute_wasi_module: wasmer_wasix::fs: Attempting to preopen / with alias None
+2025-07-08T09:32:56.611046Z TRACE ThreadId(01) wasmer_run:execute_wasm:execute_wasi_module: wasmer_wasix::fs: acquiring handle for InodeGuard ino=16761507700594825962 new_count=1
+2025-07-08T09:32:56.611264Z TRACE ThreadId(04) wasmer_run:execute_wasm:execute_wasi_module: wasmer_wasix::runtime::task_manager::tokio: spawning task_wasm in blocking thread
+2025-07-08T09:32:56.611481Z TRACE ThreadId(15) wasmer_wasix::runtime::task_manager::tokio: task_wasm started in blocking thread
+2025-07-08T09:32:56.612544Z TRACE ThreadId(15) wasmer_wasix::state::func_env: initializing with layout WasiMemoryLayout { stack_upper: 1048576, stack_lower: 0, guard_size: 0, stack_size: 1048576 }
+2025-07-08T09:32:56.612692Z DEBUG ThreadId(15) bootstrap: wasmer_wasix::state::func_env: bootstrap start
+2025-07-08T09:32:56.612715Z TRACE ThreadId(15) bootstrap: wasmer_wasix::journal::effector::save_event: skipping journal event save (enable=false, replaying=false)
+2025-07-08T09:32:56.612726Z DEBUG ThreadId(15) bootstrap: wasmer_wasix::state::func_env: bootstrap complete
+2025-07-08T09:32:56.612734Z  INFO ThreadId(15) bootstrap: wasmer_wasix::state::func_env: close time.busy=41.1µs time.idle=3.37µs
+2025-07-08T09:32:56.612744Z DEBUG ThreadId(15) wasmer_wasix::bin_factory::exec: wasi[1]::called main()
+2025-07-08T09:32:56.612857Z DEBUG ThreadId(15) args_sizes_get: wasmer_wasix::syscalls::wasi::args_sizes_get: argc=1, argv_buf_size=70
+2025-07-08T09:32:56.612868Z TRACE ThreadId(15) args_sizes_get: wasmer_wasix::syscalls::wasi::args_sizes_get: return=Errno::success
+2025-07-08T09:32:56.612885Z TRACE ThreadId(15) args_sizes_get: wasmer_wasix::syscalls::wasi::args_sizes_get: close time.busy=42.2µs time.idle=2.05µs
+2025-07-08T09:32:56.612928Z DEBUG ThreadId(15) args_get: wasmer_wasix::syscalls::wasi::args_get: args:
+                   0: CWE121_Stack_Based_Buffer_Overflow__dest_wchar_t_declare_cpy_65a.wasm
+2025-07-08T09:32:56.612937Z TRACE ThreadId(15) args_get: wasmer_wasix::syscalls::wasi::args_get: return=Errno::success
+2025-07-08T09:32:56.612943Z TRACE ThreadId(15) args_get: wasmer_wasix::syscalls::wasi::args_get: close time.busy=28.3µs time.idle=989ns
+2025-07-08T09:32:56.612992Z TRACE ThreadId(15) fd_fdstat_get: wasmer_wasix::syscalls::wasi::fd_fdstat_get: return=Errno::success fd=1
+2025-07-08T09:32:56.613002Z TRACE ThreadId(15) fd_fdstat_get: wasmer_wasix::syscalls::wasi::fd_fdstat_get: close time.busy=17.3µs time.idle=1.26µs fd=1
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+2025-07-08T09:32:56.613583Z TRACE ThreadId(15) fd_write: wasmer_wasix::syscalls::wasi::fd_write: return=Ok(Errno::success) fd=1 nwritten=100
+2025-07-08T09:32:56.613603Z TRACE ThreadId(15) fd_write: wasmer_wasix::syscalls::wasi::fd_write: close time.busy=581µs time.idle=1.03µs fd=1 nwritten=100
+2025-07-08T09:32:56.613624Z TRACE ThreadId(15) wasmer_wasix::state::env: cleaning up open file handles pid=1
+2025-07-08T09:32:56.613653Z TRACE ThreadId(15) wasmer_wasix::fs: dropping handle for InodeGuard ino=16761507700594825962 prev_handles=1
+2025-07-08T09:32:56.613661Z TRACE ThreadId(15) wasmer_wasix::fs: InodeGuard has no more open handles ino=16761507700594825962
+2025-07-08T09:32:56.613667Z TRACE ThreadId(15) wasmer_wasix::fs: weakening file descriptor fd=5 inode=16761507700594825962 ref_cnt=2
+2025-07-08T09:32:56.613673Z TRACE ThreadId(15) wasmer_wasix::fs: dropping handle for InodeGuard ino=10 prev_handles=1
+2025-07-08T09:32:56.613677Z TRACE ThreadId(15) wasmer_wasix::fs: InodeGuard has no more open handles ino=10
+2025-07-08T09:32:56.613691Z TRACE ThreadId(15) wasmer_wasix::fs: dropping file handle file_ref_count=1 ino=10
+2025-07-08T09:32:56.613698Z TRACE ThreadId(15) wasmer_wasix::fs: closing file descriptor fd=0 inode=10 ref_cnt=1
+2025-07-08T09:32:56.613706Z TRACE ThreadId(15) wasmer_wasix::fs: dropping handle for InodeGuard ino=12 prev_handles=1
+2025-07-08T09:32:56.613710Z TRACE ThreadId(15) wasmer_wasix::fs: InodeGuard has no more open handles ino=12
+2025-07-08T09:32:56.613713Z TRACE ThreadId(15) wasmer_wasix::fs: dropping file handle file_ref_count=1 ino=12
+2025-07-08T09:32:56.613718Z TRACE ThreadId(15) wasmer_wasix::fs: closing file descriptor fd=2 inode=12 ref_cnt=1
+2025-07-08T09:32:56.613723Z TRACE ThreadId(15) wasmer_wasix::fs: dropping handle for InodeGuard ino=13 prev_handles=1
+2025-07-08T09:32:56.613739Z TRACE ThreadId(15) wasmer_wasix::fs: InodeGuard has no more open handles ino=13
+2025-07-08T09:32:56.613744Z TRACE ThreadId(15) wasmer_wasix::fs: weakening file descriptor fd=3 inode=13 ref_cnt=2
+2025-07-08T09:32:56.613749Z TRACE ThreadId(15) wasmer_wasix::fs: dropping handle for InodeGuard ino=11 prev_handles=1
+2025-07-08T09:32:56.613753Z TRACE ThreadId(15) wasmer_wasix::fs: InodeGuard has no more open handles ino=11
+2025-07-08T09:32:56.613757Z TRACE ThreadId(15) wasmer_wasix::fs: dropping file handle file_ref_count=1 ino=11
+2025-07-08T09:32:56.613761Z TRACE ThreadId(15) wasmer_wasix::fs: closing file descriptor fd=1 inode=11 ref_cnt=1
+2025-07-08T09:32:56.613766Z TRACE ThreadId(15) wasmer_wasix::fs: dropping handle for InodeGuard ino=12781307830597812232 prev_handles=1
+2025-07-08T09:32:56.613770Z TRACE ThreadId(15) wasmer_wasix::fs: InodeGuard has no more open handles ino=12781307830597812232
+2025-07-08T09:32:56.613773Z TRACE ThreadId(15) wasmer_wasix::fs: weakening file descriptor fd=4 inode=12781307830597812232 ref_cnt=2
+2025-07-08T09:32:56.613792Z TRACE ThreadId(15) wasmer_wasix::os::task::process: signal-process(Signal::Sigquit) pid=0
+2025-07-08T09:32:56.613801Z TRACE ThreadId(15) wasmer_wasix::os::task::thread: signal-thread(Signal::Sigquit) tid=1
+2025-07-08T09:32:56.613840Z  INFO ThreadId(01) wasmer_run:execute_wasm:execute_wasi_module: wasmer_cli::commands::run: close time.busy=1.55ms time.idle=13.3ms
+2025-07-08T09:32:56.613882Z  INFO ThreadId(01) wasmer_run:execute_wasm: wasmer_cli::commands::run: close time.busy=14.9ms time.idle=1.44µs
+2025-07-08T09:32:56.613958Z DEBUG ThreadId(15) wasmer_wasix::bin_factory::exec: wasi[1]::main() has exited with ExitCode::0
+2025-07-08T09:32:56.613993Z DEBUG ThreadId(01) wasmer_run: wasmer_cli::commands::run: close time.busy=140ms time.idle=4.49µs

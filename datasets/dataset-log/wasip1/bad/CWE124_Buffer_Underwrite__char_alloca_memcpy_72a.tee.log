@@ -1,0 +1,18 @@
+2025-07-07T13:02:15.191440Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 54))
+2025-07-07T13:02:15.191588Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x115a0 argv_buf=*guest 0x11560
+2025-07-07T13:02:15.191624Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:15.191639Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:15.191655Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893335191653483)
+Error: failed to run main module `CWE124_Buffer_Underwrite__char_alloca_memcpy_72a.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x3b0 - CWE124_Buffer_Underwrite__char_alloca_memcpy_72a.wasm!CWE124_Buffer_Underwrite__char_alloca_memcpy_72::badSink(std::__2::vector<char*, std::__2::allocator<char*>>)
+           1:    0x6a9 - CWE124_Buffer_Underwrite__char_alloca_memcpy_72a.wasm!CWE124_Buffer_Underwrite__char_alloca_memcpy_72::bad()
+           2:   0x1e8a - CWE124_Buffer_Underwrite__char_alloca_memcpy_72a.wasm!main
+           3:   0x73ed - CWE124_Buffer_Underwrite__char_alloca_memcpy_72a.wasm!__main_void
+           4:    0x2f8 - CWE124_Buffer_Underwrite__char_alloca_memcpy_72a.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x434343a6 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

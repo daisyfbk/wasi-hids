@@ -1,0 +1,57 @@
+experiment_name: "moe_exp_02"
+output_dir: artifacts/27-01-2026/moe_exp_02/
+description:
+  datasets: "TFIDF dataset"
+  date: "27-01-2026"
+  mode: "Train per cwe"
+  random_state: 42
+  test_size: 0.2
+  val_size: 0.4
+  max_len: 10
+
+datasets:
+  tfidf: datasets/processed/new/unbalanced/moe/tfidf/dataset.pkl
+
+experts:
+  model: "lgbm"
+  params:
+    lgbm: 
+      n_estimators: 3000
+      learning_rate: 0.23808355728995814
+      max_depth: 10
+      num_leaves: 15
+      min_child_samples: 5
+      subsample: 0.6735507955510301
+      subsample_freq: 0
+      colsample_bytree: 0.7069924558580256
+      reg_alpha: 1.0
+      reg_lambda: 0.1
+      min_split_gain: 0.01
+      random_state: 42
+      n_jobs: -1
+    tfidf: 
+      min_df: 1
+      max_df: 0.8606338005262439
+      norm: null
+      token_pattern: '[^|\s]+'
+      min_ngram_range: 2
+      max_ngram_range: 4
+meta_model:
+  model: "xgboost"
+  params:
+    xgboost: 
+      n_estimators: 3600
+      learning_rate: 0.1
+      max_depth: 5
+      min_child_weight: 2
+      subsample: 0.8824281068003166
+      colsample_bytree: 0.6918685396509276
+      colsample_bylevel: 0.6595074897059605
+      colsample_bynode: 0.6
+      gamma: 1.0
+      reg_alpha: 0.0
+      reg_lambda: 0.1
+      max_delta_step: 5
+      random_state: 42
+      n_jobs: -1
+  

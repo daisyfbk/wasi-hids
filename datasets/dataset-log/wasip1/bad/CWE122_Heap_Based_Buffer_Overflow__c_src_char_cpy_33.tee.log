@@ -1,0 +1,23 @@
+2025-07-07T13:02:03.790957Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 58))
+2025-07-07T13:02:03.791140Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x114d0 argv_buf=*guest 0x11490
+2025-07-07T13:02:03.791195Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:03.791219Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:03.791241Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893323791238321)
+Error: failed to run main module `CWE122_Heap_Based_Buffer_Overflow__c_src_char_cpy_33.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x58fb - CWE122_Heap_Based_Buffer_Overflow__c_src_char_cpy_33.wasm!memchr
+           1:   0x623c - CWE122_Heap_Based_Buffer_Overflow__c_src_char_cpy_33.wasm!strnlen
+           2:   0x3d1d - CWE122_Heap_Based_Buffer_Overflow__c_src_char_cpy_33.wasm!printf_core
+           3:   0x3251 - CWE122_Heap_Based_Buffer_Overflow__c_src_char_cpy_33.wasm!vfprintf
+           4:   0x2770 - CWE122_Heap_Based_Buffer_Overflow__c_src_char_cpy_33.wasm!printf
+           5:    0x4c3 - CWE122_Heap_Based_Buffer_Overflow__c_src_char_cpy_33.wasm!printLine
+           6:    0x3bb - CWE122_Heap_Based_Buffer_Overflow__c_src_char_cpy_33.wasm!CWE122_Heap_Based_Buffer_Overflow__c_src_char_cpy_33::bad()
+           7:    0x43d - CWE122_Heap_Based_Buffer_Overflow__c_src_char_cpy_33.wasm!main
+           8:   0x25c3 - CWE122_Heap_Based_Buffer_Overflow__c_src_char_cpy_33.wasm!__main_void
+           9:    0x244 - CWE122_Heap_Based_Buffer_Overflow__c_src_char_cpy_33.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x41414141 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

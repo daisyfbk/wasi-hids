@@ -1,0 +1,34 @@
+experiment_name: "xgboost_exp_04"
+description: 
+  datasets: "New Flat Seq + globals dataset"
+  mode: "Train full"
+  random_state: 42
+  test_size: 0.2
+  val_size: 0.2
+  max_len: 10
+  max_per_label: 100
+  date: "13-02-2026"
+
+datasets:
+  flat_seq_plus_globals: datasets/processed/new/balanced/all_cwes/flat_seq_plus_globals/dataset.pkl
+
+output_dir: artifacts/13-02-2026/xgboost_exp_04
+
+training:
+  mode: full
+  params:
+    xgboost: 
+        n_estimators: 3600
+        learning_rate: 0.1
+        max_depth: 5
+        min_child_weight: 2
+        subsample: 0.8824281068003166
+        colsample_bytree: 0.6918685396509276
+        colsample_bylevel: 0.6595074897059605
+        colsample_bynode: 0.6
+        gamma: 1.0
+        reg_alpha: 0.0
+        reg_lambda: 0.1
+        max_delta_step: 5
+        random_state: 42
+        n_jobs: -1

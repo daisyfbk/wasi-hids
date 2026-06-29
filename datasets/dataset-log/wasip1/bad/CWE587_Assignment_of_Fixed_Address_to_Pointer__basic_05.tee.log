@@ -1,0 +1,17 @@
+2025-07-07T13:03:45.688498Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 61))
+2025-07-07T13:03:45.688618Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x114f0 argv_buf=*guest 0x114a0
+2025-07-07T13:03:45.688653Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:03:45.688667Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:03:45.688682Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893425688681106)
+Error: failed to run main module `CWE587_Assignment_of_Fixed_Address_to_Pointer__basic_05.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x2ae - CWE587_Assignment_of_Fixed_Address_to_Pointer__basic_05.wasm!CWE587_Assignment_of_Fixed_Address_to_Pointer__basic_05_bad
+           1:    0x33a - CWE587_Assignment_of_Fixed_Address_to_Pointer__basic_05.wasm!main
+           2:   0x24ac - CWE587_Assignment_of_Fixed_Address_to_Pointer__basic_05.wasm!__main_void
+           3:    0x241 - CWE587_Assignment_of_Fixed_Address_to_Pointer__basic_05.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x400000 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

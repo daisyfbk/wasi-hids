@@ -1,0 +1,25 @@
+2025-07-07T13:03:54.916835Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 41))
+2025-07-07T13:03:54.916956Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11560 argv_buf=*guest 0x11530
+2025-07-07T13:03:54.916990Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:03:54.917005Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:03:54.917020Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893434917018714)
+2025-07-07T13:03:54.917133Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(2) iovs=*guest 0x11090/2
+Assertion failed: 0 (2025-07-07T13:03:54.917246Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(21)
+2025-07-07T13:03:54.917261Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(2) iovs=*guest 0x11090/2
+src/testcases/CWE617_Reachable_Assertion/CWE617_Reachable_Assertion__zero_16.c2025-07-07T13:03:54.917275Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(78)
+2025-07-07T13:03:54.917288Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(2) iovs=*guest 0x11400/2
+: CWE617_Reachable_Assertion__zero_16_bad: 27)
+2025-07-07T13:03:54.917299Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(47)
+Error: failed to run main module `CWE617_Reachable_Assertion__zero_16.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x24ed - CWE617_Reachable_Assertion__zero_16.wasm!abort
+           1:   0x2584 - CWE617_Reachable_Assertion__zero_16.wasm!__assert_fail
+           2:    0x290 - CWE617_Reachable_Assertion__zero_16.wasm!CWE617_Reachable_Assertion__zero_16_bad
+           3:    0x2ef - CWE617_Reachable_Assertion__zero_16.wasm!main
+           4:   0x23f3 - CWE617_Reachable_Assertion__zero_16.wasm!__main_void
+           5:    0x248 - CWE617_Reachable_Assertion__zero_16.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: wasm `unreachable` instruction executed

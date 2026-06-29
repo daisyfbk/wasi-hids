@@ -1,0 +1,26 @@
+for file in *.wasm; do WASMTIME_LOG=wasmtime_wasi=trace wasmtime $file &> ../trace/${file%.c.wasm}.log < ../input.txt; done
+
+for file in *.wasm; do RUST_LOG=wasmtime_wasi=trace wasmtime -D log-to-files $file < ../input.txt; mv wasmtime.dbg.main ../trace/${file%.c.wasm}.log; done
+
+ RUST_LOG=wasmtime_wasi=trace wasmtime -D log-to-files CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fgets_03.c.wasm < input.txt
+
+
+for file in *.wasm; do wasm-tools component new $file -o ../component/${file%.c.wasm}.comp.wasm --adapt ../../wasi_snapshot_preview1.command.wasm; done
+
+for file in *.wasm; do wasm-tools component wit $file -j > ../wit/${file%.wasm}.json; done
+
+for file in *.wasm; do RUST_LOG=wasmtime_wasi=trace gtimeout 10 wasmtime -D log-to-files $file < ../input.txt; mv wasmtime.dbg.main ${file%.wasm}.log; done
+
+for file in *.wasm; do WASMTIME_LOG=wasmtime_wasi=trace gtimeout 2 wasmtime $file < ../input.txt |& tee ${file%.wasm}.tee.log; done
+for file in *.wasm; do WASMTIME_LOG=wasmtime_wasi=trace timeout 2 wasmtime --dir=. $file < ../input.txt |& tee ${file%.wasm}.tee.log; done
+
+for file in *.wasm; do timeout 2 wasmer run -vvv --dir=. $file < ../input.txt &> ${file%.wasm}.wasmer.log; done
+
+
+for file in *.wasm; do gtimeout 2 wasmtime --dir=. $file < ../input.txt; done
+
+
+for file in *.wasm; do gtimeout 2 wasmtime --dir=. $file < ../input.txt; done
+
+
+for file in *.wasm; do WASMTIME_LOG=wasmtime_wasi=trace timeout 2 wasmtime --dir=. $file < ../../input.txt |& tee ${file%.wasm}.tee.log; done

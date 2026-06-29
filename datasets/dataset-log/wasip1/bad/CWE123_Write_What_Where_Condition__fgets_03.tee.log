@@ -1,0 +1,19 @@
+2025-07-07T13:02:14.421738Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 49))
+2025-07-07T13:02:14.421859Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x10ff0 argv_buf=*guest 0x10fb0
+2025-07-07T13:02:14.421890Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:14.421909Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:14.421930Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893334421927331)
+2025-07-07T13:02:14.421988Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(0) iovs=*guest 0x10f48/1
+2025-07-07T13:02:14.423645Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(37)
+Error: failed to run main module `CWE123_Write_What_Where_Condition__fgets_03.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x381 - CWE123_Write_What_Where_Condition__fgets_03.wasm!CWE123_Write_What_Where_Condition__fgets_03_bad
+           1:    0x415 - CWE123_Write_What_Where_Condition__fgets_03.wasm!main
+           2:   0x2519 - CWE123_Write_What_Where_Condition__fgets_03.wasm!__main_void
+           3:    0x23a - CWE123_Write_What_Where_Condition__fgets_03.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x363534 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

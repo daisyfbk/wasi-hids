@@ -1,0 +1,20 @@
+2025-07-07T13:01:40.394018Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 58))
+2025-07-07T13:01:40.394174Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11a70 argv_buf=*guest 0x11a30
+2025-07-07T13:01:40.394212Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:01:40.394228Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:01:40.394244Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893300394242661)
+2025-07-07T13:01:40.394289Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(0) iovs=*guest 0x11988/1
+2025-07-07T13:01:40.394860Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(37)
+Error: failed to run main module `CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_72a.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x421 - CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_72a.wasm!CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_72::badSink(std::__2::vector<int, std::__2::allocator<int>>)
+           1:    0x7bf - CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_72a.wasm!CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_72::bad()
+           2:   0x1f94 - CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_72a.wasm!main
+           3:   0x7553 - CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_72a.wasm!__main_void
+           4:    0x324 - CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_72a.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x1d704dc4 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

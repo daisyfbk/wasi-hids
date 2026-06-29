@@ -1,0 +1,19 @@
+2025-07-07T13:02:46.063530Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 57))
+2025-07-07T13:02:46.063635Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11b70 argv_buf=*guest 0x11b30
+2025-07-07T13:02:46.063670Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:46.063685Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:46.063700Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893366063699151)
+2025-07-07T13:02:46.063760Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(0) iovs=*guest 0x118a8/1
+2025-07-07T13:02:46.064241Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(37)
+Error: failed to run main module `CWE194_Unexpected_Sign_Extension__fscanf_memmove_04.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x9f33 - CWE194_Unexpected_Sign_Extension__fscanf_memmove_04.wasm!memmove
+           1:    0x400 - CWE194_Unexpected_Sign_Extension__fscanf_memmove_04.wasm!CWE194_Unexpected_Sign_Extension__fscanf_memmove_04_bad
+           2:    0x4c7 - CWE194_Unexpected_Sign_Extension__fscanf_memmove_04.wasm!main
+           3:   0x30b6 - CWE194_Unexpected_Sign_Extension__fscanf_memmove_04.wasm!__main_void
+           4:    0x2b1 - CWE194_Unexpected_Sign_Extension__fscanf_memmove_04.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: out of bounds memory access

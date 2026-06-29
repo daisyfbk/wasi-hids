@@ -1,0 +1,20 @@
+2025-07-07T13:02:45.531602Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 55))
+2025-07-07T13:02:45.531725Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11970 argv_buf=*guest 0x11930
+2025-07-07T13:02:45.531761Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:45.531776Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:45.531792Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893365531791090)
+2025-07-07T13:02:45.531861Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(0) iovs=*guest 0x118c8/1
+2025-07-07T13:02:45.532332Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(37)
+Error: failed to run main module `CWE194_Unexpected_Sign_Extension__fgets_memcpy_41.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x6069 - CWE194_Unexpected_Sign_Extension__fgets_memcpy_41.wasm!memcpy
+           1:    0x36a - CWE194_Unexpected_Sign_Extension__fgets_memcpy_41.wasm!CWE194_Unexpected_Sign_Extension__fgets_memcpy_41_badSink
+           2:    0x476 - CWE194_Unexpected_Sign_Extension__fgets_memcpy_41.wasm!CWE194_Unexpected_Sign_Extension__fgets_memcpy_41_bad
+           3:    0x4e8 - CWE194_Unexpected_Sign_Extension__fgets_memcpy_41.wasm!main
+           4:   0x266e - CWE194_Unexpected_Sign_Extension__fgets_memcpy_41.wasm!__main_void
+           5:    0x26c - CWE194_Unexpected_Sign_Extension__fgets_memcpy_41.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: out of bounds memory access

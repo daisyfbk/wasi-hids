@@ -1,0 +1,20 @@
+2025-07-07T13:02:19.130612Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 46))
+2025-07-07T13:02:19.130737Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11970 argv_buf=*guest 0x11930
+2025-07-07T13:02:19.130772Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:19.130789Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:19.130807Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893339130805415)
+2025-07-07T13:02:19.130881Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(0) iovs=*guest 0x118b8/1
+2025-07-07T13:02:19.131356Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(37)
+Error: failed to run main module `CWE126_Buffer_Overread__CWE129_fgets_63a.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x359 - CWE126_Buffer_Overread__CWE129_fgets_63a.wasm!CWE126_Buffer_Overread__CWE129_fgets_63b_badSink
+           1:    0x444 - CWE126_Buffer_Overread__CWE129_fgets_63a.wasm!CWE126_Buffer_Overread__CWE129_fgets_63_bad
+           2:    0x4b6 - CWE126_Buffer_Overread__CWE129_fgets_63a.wasm!main
+           3:   0x2616 - CWE126_Buffer_Overread__CWE129_fgets_63a.wasm!__main_void
+           4:    0x26c - CWE126_Buffer_Overread__CWE129_fgets_63a.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x1d704d04 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

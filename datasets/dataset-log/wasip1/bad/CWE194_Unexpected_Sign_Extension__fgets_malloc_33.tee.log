@@ -1,0 +1,25 @@
+2025-07-07T13:02:45.427375Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 55))
+2025-07-07T13:02:45.427496Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11970 argv_buf=*guest 0x11930
+2025-07-07T13:02:45.427531Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:45.427546Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:45.427562Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893365427560650)
+2025-07-07T13:02:45.427604Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(0) iovs=*guest 0x118b8/1
+2025-07-07T13:02:45.428041Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(37)
+2025-07-07T13:02:45.428148Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_seek"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(0) offset=-30 whence=Cur
+2025-07-07T13:02:45.428175Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_seek"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Err(Error { inner: Spipe })
+2025-07-07T13:02:45.428212Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="proc_exit"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: rval=4294967295
+2025-07-07T13:02:45.428234Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="proc_exit"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=exit with invalid exit status outside of [0..126)
+Error: failed to run main module `CWE194_Unexpected_Sign_Extension__fgets_malloc_33.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x2798 - CWE194_Unexpected_Sign_Extension__fgets_malloc_33.wasm!__wasi_proc_exit
+           1:   0x2619 - CWE194_Unexpected_Sign_Extension__fgets_malloc_33.wasm!_Exit
+           2:   0x2815 - CWE194_Unexpected_Sign_Extension__fgets_malloc_33.wasm!exit
+           3:    0x3ff - CWE194_Unexpected_Sign_Extension__fgets_malloc_33.wasm!CWE194_Unexpected_Sign_Extension__fgets_malloc_33::bad()
+           4:    0x50c - CWE194_Unexpected_Sign_Extension__fgets_malloc_33.wasm!main
+           5:   0x2692 - CWE194_Unexpected_Sign_Extension__fgets_malloc_33.wasm!__main_void
+           6:    0x26c - CWE194_Unexpected_Sign_Extension__fgets_malloc_33.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: exit with invalid exit status outside of [0..126)

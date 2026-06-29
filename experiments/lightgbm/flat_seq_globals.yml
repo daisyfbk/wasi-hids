@@ -1,0 +1,33 @@
+experiment_name: "lgbm_exp_04"
+description:
+  datasets: "New Flat Seq + globals dataset"
+  mode: "Training full"
+  random_state: 42
+  test_size: 0.2
+  val_size: 0.2
+  max_len: 10
+  max_per_label: 100
+  date: "13-02-2026"
+
+datasets:
+  main: datasets/processed/new/balanced/all_cwes/flat_seq_plus_globals/dataset.pkl
+
+output_dir: artifacts/13-02-2026/lgbm_exp_04
+
+training:
+  mode: "full"
+  params:
+    lgbm:
+      n_estimators: 2800
+      learning_rate: 0.03275343903823484
+      max_depth: 4
+      num_leaves: 255
+      min_child_samples: 80
+      subsample: 0.8448714590974781
+      subsample_freq: 10
+      colsample_bytree: 0.9234019335628625
+      reg_alpha: 0.0
+      reg_lambda: 0.1
+      min_split_gain: 0.01
+      random_state: 42
+      n_jobs: -1

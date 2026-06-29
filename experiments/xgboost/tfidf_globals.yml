@@ -1,0 +1,42 @@
+experiment_name: "xgboost_exp_03"
+description: 
+  datasets: "New TFIDF + globals dataset"
+  mode: "Train full"
+  random_state: 42
+  test_size: 0.2
+  val_size: 0.2
+  max_len: 10
+  max_per_label: 100
+  date: "13-02-2026"
+
+datasets:
+  tfidf: datasets/processed/new/balanced/all_cwes/tfidf/dataset.pkl
+  globals: datasets/processed/new/balanced/all_cwes/globals/dataset.pkl
+
+output_dir: artifacts/13-02-2026/xgboost_exp_03
+
+training:
+  mode: full
+  params:
+    xgboost:
+      n_estimators: 2700
+      learning_rate: 0.05
+      max_depth: 3
+      min_child_weight: 1
+      subsample: 0.7954882036002208
+      colsample_bytree: 0.9891488792897555
+      colsample_bylevel: 0.9206014055881875
+      colsample_bynode: 0.8
+      gamma: 0.0
+      reg_alpha: 0.0
+      reg_lambda: 5.0
+      max_delta_step: 5
+      random_state: 42
+      n_jobs: -1
+    tfidf:
+      token_pattern: '[^|\\s]+'
+      min_df: 5
+      max_df: 1.0
+      norm: "l1"
+      min_ngram_range: 1
+      max_ngram_range: 5

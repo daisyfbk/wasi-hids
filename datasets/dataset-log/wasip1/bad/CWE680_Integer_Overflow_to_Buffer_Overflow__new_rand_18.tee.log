@@ -1,0 +1,27 @@
+2025-07-07T13:04:03.780858Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 61))
+2025-07-07T13:04:03.781024Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11530 argv_buf=*guest 0x114e0
+2025-07-07T13:04:03.781111Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:04:03.781181Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:04:03.781227Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893443781224387)
+2025-07-07T13:04:03.781298Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(2) iovs=*guest 0x11480/2
+libc++abi: 2025-07-07T13:04:03.781428Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(11)
+2025-07-07T13:04:03.781447Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(2) iovs=*guest 0x113b0/2
+bad_alloc was thrown in -fno-exceptions mode2025-07-07T13:04:03.781500Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(44)
+2025-07-07T13:04:03.781512Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(2) iovs=*guest 0x11470/2
+
+2025-07-07T13:04:03.781570Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1)
+Error: failed to run main module `CWE680_Integer_Overflow_to_Buffer_Overflow__new_rand_18.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x2801 - CWE680_Integer_Overflow_to_Buffer_Overflow__new_rand_18.wasm!abort
+           1:    0x596 - CWE680_Integer_Overflow_to_Buffer_Overflow__new_rand_18.wasm!abort_message
+           2:    0x5fb - CWE680_Integer_Overflow_to_Buffer_Overflow__new_rand_18.wasm!operator new(unsigned long)
+           3:    0x607 - CWE680_Integer_Overflow_to_Buffer_Overflow__new_rand_18.wasm!operator new[](unsigned long)
+           4:    0x389 - CWE680_Integer_Overflow_to_Buffer_Overflow__new_rand_18.wasm!CWE680_Integer_Overflow_to_Buffer_Overflow__new_rand_18::bad()
+           5:    0x4c2 - CWE680_Integer_Overflow_to_Buffer_Overflow__new_rand_18.wasm!main
+           6:   0x2707 - CWE680_Integer_Overflow_to_Buffer_Overflow__new_rand_18.wasm!__main_void
+           7:    0x25b - CWE680_Integer_Overflow_to_Buffer_Overflow__new_rand_18.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: wasm `unreachable` instruction executed

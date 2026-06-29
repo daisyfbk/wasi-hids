@@ -1,0 +1,24 @@
+2025-07-07T13:02:02.327769Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 63))
+2025-07-07T13:02:02.327919Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x114e0 argv_buf=*guest 0x11490
+2025-07-07T13:02:02.327956Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:02.327970Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:02.327986Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893322327984808)
+Error: failed to run main module `CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67a.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x590a - CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67a.wasm!memchr
+           1:   0x6100 - CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67a.wasm!strnlen
+           2:   0x3d2c - CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67a.wasm!printf_core
+           3:   0x3260 - CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67a.wasm!vfprintf
+           4:   0x277f - CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67a.wasm!printf
+           5:    0x4ea - CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67a.wasm!printLine
+           6:    0x34a - CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67a.wasm!CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67b_badSink
+           7:    0x3f2 - CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67a.wasm!CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67_bad
+           8:    0x464 - CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67a.wasm!main
+           9:   0x25ea - CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67a.wasm!__main_void
+          10:    0x243 - CWE122_Heap_Based_Buffer_Overflow__c_CWE806_char_ncat_67a.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x41414141 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

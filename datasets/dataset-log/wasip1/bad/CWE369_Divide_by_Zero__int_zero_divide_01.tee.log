@@ -1,0 +1,16 @@
+2025-07-07T13:02:59.399577Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 47))
+2025-07-07T13:02:59.399695Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x114d0 argv_buf=*guest 0x11490
+2025-07-07T13:02:59.399728Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:59.399742Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:59.399756Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893379399755064)
+Error: failed to run main module `CWE369_Divide_by_Zero__int_zero_divide_01.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x2a6 - CWE369_Divide_by_Zero__int_zero_divide_01.wasm!CWE369_Divide_by_Zero__int_zero_divide_01_bad
+           1:    0x31d - CWE369_Divide_by_Zero__int_zero_divide_01.wasm!main
+           2:   0x247d - CWE369_Divide_by_Zero__int_zero_divide_01.wasm!__main_void
+           3:    0x241 - CWE369_Divide_by_Zero__int_zero_divide_01.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: integer divide by zero

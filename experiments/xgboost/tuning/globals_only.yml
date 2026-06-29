@@ -1,0 +1,67 @@
+experiment_name: "xgboost_tuning_exp_01"
+description:
+  datasets: "New globals only dataset"
+  mode: "Tuning full"
+  random_state: 42
+  test_size: 0.2
+  val_size: 0.2
+  max_len: 10
+  max_per_label: 100
+  date: "20-01-2026"
+
+datasets:
+  main: datasets/processed/new/balanced/globals/dataset.pkl
+
+output_dir: artifacts/20-01-2026/tuning/xgboost_tuning_exp_01
+
+tuning:
+  n_trials: 100
+  mode: full
+  metric: "f1"
+  search_space:
+    xgboost:
+      n_estimators:
+        type: range
+        values: [300, 3000, 300]
+      learning_rate:
+        type: choice
+        values: [0.005, 0.01, 0.02, 0.05, 0.1]
+      max_depth:
+        type: choice
+        values: [3, 4, 5, 6, 8, 10, 12, 20]
+      min_child_weight:
+        type: choice
+        values: [1, 2, 4, 8, 16]
+      subsample:
+        type: "range"
+        values: [0.6, 1.0, 0.1]
+      colsample_bytree:
+        type: "range"
+        values: [0.6, 1.0, 0.1]
+      colsample_bylevel:
+        type: "range"
+        values: [0.6, 1.0, 0.1]
+      colsample_bynode:
+        type: "choice"
+        values: [1.0, 0.8, 0.6]
+      gamma:                 
+        type: choice
+        values: [0.0, 0.01, 0.05, 0.1, 0.5, 1.0]
+      reg_alpha:              
+        type: choice
+        values: [0.0, 0.01, 0.1, 1.0, 5.0, 10.0]
+      reg_lambda:     
+        type: choice
+        values: [0.1, 1.0, 5.0, 10.0, 20.0]
+      max_delta_step:
+        type: choice
+        values: [0, 1, 5]
+      scale_pos_weight:
+        type: choice
+        values: [1.0]
+      random_state:
+        type: choice
+        values: [42]    
+      n_jobs:
+        type: choice
+        values: [-1]  

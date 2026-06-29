@@ -1,0 +1,18 @@
+2025-07-07T13:02:48.565984Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 66))
+2025-07-07T13:02:48.566144Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x114e0 argv_buf=*guest 0x11490
+2025-07-07T13:02:48.566183Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:48.566198Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:48.566213Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893368566212101)
+Error: failed to run main module `CWE195_Signed_to_Unsigned_Conversion_Error__rand_memmove_66a.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x5f3b - CWE195_Signed_to_Unsigned_Conversion_Error__rand_memmove_66a.wasm!memmove
+           1:    0x335 - CWE195_Signed_to_Unsigned_Conversion_Error__rand_memmove_66a.wasm!CWE195_Signed_to_Unsigned_Conversion_Error__rand_memmove_66b_badSink
+           2:    0x47d - CWE195_Signed_to_Unsigned_Conversion_Error__rand_memmove_66a.wasm!CWE195_Signed_to_Unsigned_Conversion_Error__rand_memmove_66_bad
+           3:    0x4ef - CWE195_Signed_to_Unsigned_Conversion_Error__rand_memmove_66a.wasm!main
+           4:   0x2675 - CWE195_Signed_to_Unsigned_Conversion_Error__rand_memmove_66a.wasm!__main_void
+           5:    0x244 - CWE195_Signed_to_Unsigned_Conversion_Error__rand_memmove_66a.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: out of bounds memory access

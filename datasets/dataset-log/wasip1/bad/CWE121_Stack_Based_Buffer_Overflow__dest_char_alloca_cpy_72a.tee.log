@@ -1,0 +1,35 @@
+2025-07-07T13:01:56.012957Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 66))
+2025-07-07T13:01:56.013107Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x115b0 argv_buf=*guest 0x11560
+2025-07-07T13:01:56.013172Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:01:56.013188Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:01:56.013204Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893316013202914)
+2025-07-07T13:01:56.013259Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_fdstat_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(1)
+2025-07-07T13:01:56.013337Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_fdstat_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(Fdstat { fs_filetype: Unknown, fs_flags: Fdflags(0x0), fs_rights_base: Rights(FD_WRITE), fs_rights_inheriting: Rights(FD_WRITE) })
+2025-07-07T13:01:56.013403Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(1) iovs=*guest 0x10f60/2
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC2025-07-07T13:01:56.013452Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(99)
+2025-07-07T13:01:56.013465Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(1) iovs=*guest 0x10f60/2
+
+2025-07-07T13:01:56.013486Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1)
+Error: failed to run main module `CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x643f - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!dlfree
+           1:   0x6420 - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!free
+           2:   0x4a52 - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!operator delete(void*)
+           3:   0x4a5d - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!operator delete(void*, unsigned long)
+           4:   0x24c9 - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!void std::__2::__libcpp_operator_delete[abi:nn190105]<void*, unsigned long>(void*, unsigned long)
+           5:   0x2405 - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!void std::__2::__do_deallocate_handle_size[abi:nn190105]<>(void*, unsigned long)
+           6:   0x2301 - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!std::__2::__libcpp_deallocate[abi:nn190105](void*, unsigned long, unsigned long)
+           7:   0x20f7 - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!std::__2::allocator<char*>::deallocate[abi:nn190105](char**, unsigned long)
+           8:   0x1fbb - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!std::__2::allocator_traits<std::__2::allocator<char*>>::deallocate[abi:nn190105](std::__2::allocator<char*>&, char**, unsigned long)
+           9:   0x1cf9 - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!std::__2::vector<char*, std::__2::allocator<char*>>::__destroy_vector::operator()[abi:nn190105]()
+          10:    0xc97 - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!std::__2::vector<char*, std::__2::allocator<char*>>::~vector[abi:nn190105]()
+          11:    0x5a3 - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72::bad()
+          12:   0x1d6c - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!main
+          13:   0x73c6 - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!__main_void
+          14:    0x2fa - CWE121_Stack_Based_Buffer_Overflow__dest_char_alloca_cpy_72a.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x4343433f in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

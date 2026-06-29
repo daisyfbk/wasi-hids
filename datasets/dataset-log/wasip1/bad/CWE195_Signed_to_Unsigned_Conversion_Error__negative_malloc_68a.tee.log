@@ -1,0 +1,22 @@
+2025-07-07T13:02:47.937936Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 69))
+2025-07-07T13:02:47.938051Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x114e0 argv_buf=*guest 0x11490
+2025-07-07T13:02:47.938118Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:47.938136Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:47.938152Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893367938150974)
+2025-07-07T13:02:47.938166Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="proc_exit"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: rval=4294967295
+2025-07-07T13:02:47.938191Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="proc_exit"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=exit with invalid exit status outside of [0..126)
+Error: failed to run main module `CWE195_Signed_to_Unsigned_Conversion_Error__negative_malloc_68a.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x26c5 - CWE195_Signed_to_Unsigned_Conversion_Error__negative_malloc_68a.wasm!__wasi_proc_exit
+           1:   0x255c - CWE195_Signed_to_Unsigned_Conversion_Error__negative_malloc_68a.wasm!_Exit
+           2:   0x2742 - CWE195_Signed_to_Unsigned_Conversion_Error__negative_malloc_68a.wasm!exit
+           3:    0x3de - CWE195_Signed_to_Unsigned_Conversion_Error__negative_malloc_68a.wasm!CWE195_Signed_to_Unsigned_Conversion_Error__negative_malloc_68b_badSink
+           4:    0x2ae - CWE195_Signed_to_Unsigned_Conversion_Error__negative_malloc_68a.wasm!CWE195_Signed_to_Unsigned_Conversion_Error__negative_malloc_68_bad
+           5:    0x320 - CWE195_Signed_to_Unsigned_Conversion_Error__negative_malloc_68a.wasm!main
+           6:   0x25d5 - CWE195_Signed_to_Unsigned_Conversion_Error__negative_malloc_68a.wasm!__main_void
+           7:    0x243 - CWE195_Signed_to_Unsigned_Conversion_Error__negative_malloc_68a.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: exit with invalid exit status outside of [0..126)

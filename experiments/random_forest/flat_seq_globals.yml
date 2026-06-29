@@ -1,0 +1,28 @@
+experiment_name: "rf_exp_04"
+description:
+  datasets: "New Flat Seq + globals dataset"
+  mode: "Training full"
+  random_state: 42
+  test_size: 0.2
+  val_size: 0.2
+  max_len: 10
+  max_per_label: 100
+  date: "14-02-2026"
+
+datasets:
+  main: datasets/processed/new/balanced/all_cwes_2_labels/flat_seq_plus_globals/dataset.pkl
+
+output_dir: artifacts/14-02-2026/rf_exp_04
+training:
+  mode: full
+  params:
+    rf:
+      n_estimators: 800
+      max_depth: 32
+      min_samples_split: 20
+      min_samples_leaf: 1
+      random_state: 42
+      class_weight: "balanced_subsample"
+      max_features: 0.8
+      n_jobs: -1
+    

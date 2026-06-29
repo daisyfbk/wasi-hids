@@ -1,0 +1,30 @@
+2025-07-07T13:01:55.694180Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 69))
+2025-07-07T13:01:55.694297Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11500 argv_buf=*guest 0x114b0
+2025-07-07T13:01:55.694330Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:01:55.694344Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:01:55.694360Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893315694358693)
+2025-07-07T13:01:55.694393Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_fdstat_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(1)
+2025-07-07T13:01:55.694453Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_fdstat_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(Fdstat { fs_filetype: Unknown, fs_flags: Fdflags(0x0), fs_rights_base: Rights(FD_WRITE), fs_rights_inheriting: Rights(FD_WRITE) })
+2025-07-07T13:01:55.694533Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(1) iovs=*guest 0x10ff0/2
+0123456789abcdef0123456789abcde2025-07-07T13:01:55.694580Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(31)
+2025-07-07T13:01:55.694591Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(1) iovs=*guest 0x10ff0/2
+
+2025-07-07T13:01:55.694604Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1)
+Error: failed to run main module `CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memcpy_06.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x590c - CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memcpy_06.wasm!memchr
+           1:   0x5ff1 - CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memcpy_06.wasm!strnlen
+           2:   0x3c6b - CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memcpy_06.wasm!printf_core
+           3:   0x319f - CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memcpy_06.wasm!vfprintf
+           4:   0x26be - CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memcpy_06.wasm!printf
+           5:    0x429 - CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memcpy_06.wasm!printLine
+           6:    0x331 - CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memcpy_06.wasm!CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memcpy_06_bad
+           7:    0x3a3 - CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memcpy_06.wasm!main
+           8:   0x2529 - CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memcpy_06.wasm!__main_void
+           9:    0x241 - CWE121_Stack_Based_Buffer_Overflow__char_type_overrun_memcpy_06.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x33323130 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

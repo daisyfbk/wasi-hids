@@ -1,0 +1,23 @@
+2025-07-07T13:01:53.961838Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 71))
+2025-07-07T13:01:53.961966Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x114e0 argv_buf=*guest 0x11490
+2025-07-07T13:01:53.962002Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:01:53.962018Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:01:53.962033Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893313962032146)
+Error: failed to run main module `CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_memcpy_33.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x58cf - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_memcpy_33.wasm!memchr
+           1:   0x6077 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_memcpy_33.wasm!strnlen
+           2:   0x3cf1 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_memcpy_33.wasm!printf_core
+           3:   0x3225 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_memcpy_33.wasm!vfprintf
+           4:   0x2744 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_memcpy_33.wasm!printf
+           5:    0x4af - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_memcpy_33.wasm!printLine
+           6:    0x3b6 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_memcpy_33.wasm!CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_memcpy_33::bad()
+           7:    0x429 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_memcpy_33.wasm!main
+           8:   0x25af - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_memcpy_33.wasm!__main_void
+           9:    0x241 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_memcpy_33.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x41414141 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

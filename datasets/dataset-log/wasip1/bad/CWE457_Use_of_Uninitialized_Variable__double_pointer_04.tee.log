@@ -1,0 +1,17 @@
+2025-07-07T13:03:31.766489Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 61))
+2025-07-07T13:03:31.766610Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x114e0 argv_buf=*guest 0x11490
+2025-07-07T13:03:31.766645Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:03:31.766660Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:03:31.766675Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893411766673847)
+Error: failed to run main module `CWE457_Use_of_Uninitialized_Variable__double_pointer_04.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x291 - CWE457_Use_of_Uninitialized_Variable__double_pointer_04.wasm!CWE457_Use_of_Uninitialized_Variable__double_pointer_04_bad
+           1:    0x30a - CWE457_Use_of_Uninitialized_Variable__double_pointer_04.wasm!main
+           2:   0x246e - CWE457_Use_of_Uninitialized_Variable__double_pointer_04.wasm!__main_void
+           3:    0x245 - CWE457_Use_of_Uninitialized_Variable__double_pointer_04.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x184ff9c6 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

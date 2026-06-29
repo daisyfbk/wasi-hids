@@ -1,0 +1,47 @@
+experiment_name: "rf_tuning_exp_01"
+description:
+  datasets: "New globals dataset"
+  mode: "Tuning full"
+  random_state: 42
+  test_size: 0.2
+  val_size: 0.2
+  max_len: 10
+  max_per_label: 50
+  date: "20-01-2026"
+
+datasets:
+  globals: datasets/processed/new/balanced/globals/dataset.pkl
+
+output_dir: artifacts/20-01-2026/tuning/rf_tuning_exp_01
+tuning:
+  mode: full
+  metric: "f1"
+  n_trials: 100
+  search_space:
+    rf:
+      n_estimators:
+        type: range
+        values: [200, 1000, 100]
+      max_depth:
+        type: choice
+        values: [null, 8, 12, 16, 24, 32, 48]
+      min_samples_split:
+        type: choice
+        values: [2, 5, 10, 20, 50]
+      min_samples_leaf:
+        type: choice
+        values: [1, 2, 4, 8, 16]
+      random_state:
+        type: choice
+        values: [42]
+      class_weight:
+        type: choice
+        values: ["balanced", "balanced_subsample"]
+      max_features:
+        type: choice
+        values: ["sqrt", "log2", 0.3, 0.5, 0.8]
+      n_jobs:
+        type: choice
+        values: [-1]
+    
+      

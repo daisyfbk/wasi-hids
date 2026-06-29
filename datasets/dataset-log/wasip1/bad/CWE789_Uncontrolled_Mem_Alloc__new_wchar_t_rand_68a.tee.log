@@ -1,0 +1,28 @@
+2025-07-07T13:04:19.486570Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 57))
+2025-07-07T13:04:19.486673Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x118e0 argv_buf=*guest 0x118a0
+2025-07-07T13:04:19.486705Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:04:19.486722Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:04:19.486737Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893459486735875)
+2025-07-07T13:04:19.486787Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(2) iovs=*guest 0x11830/2
+libc++abi: 2025-07-07T13:04:19.486916Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(11)
+2025-07-07T13:04:19.486965Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(2) iovs=*guest 0x11760/2
+bad_alloc was thrown in -fno-exceptions mode2025-07-07T13:04:19.486980Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(44)
+2025-07-07T13:04:19.486989Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(2) iovs=*guest 0x11820/2
+
+2025-07-07T13:04:19.487000Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_write"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1)
+Error: failed to run main module `CWE789_Uncontrolled_Mem_Alloc__new_wchar_t_rand_68a.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x2863 - CWE789_Uncontrolled_Mem_Alloc__new_wchar_t_rand_68a.wasm!abort
+           1:    0x5f8 - CWE789_Uncontrolled_Mem_Alloc__new_wchar_t_rand_68a.wasm!abort_message
+           2:    0x65d - CWE789_Uncontrolled_Mem_Alloc__new_wchar_t_rand_68a.wasm!operator new(unsigned long)
+           3:    0x669 - CWE789_Uncontrolled_Mem_Alloc__new_wchar_t_rand_68a.wasm!operator new[](unsigned long)
+           4:    0x410 - CWE789_Uncontrolled_Mem_Alloc__new_wchar_t_rand_68a.wasm!CWE789_Uncontrolled_Mem_Alloc__new_wchar_t_rand_68::badSink()
+           5:    0x2df - CWE789_Uncontrolled_Mem_Alloc__new_wchar_t_rand_68a.wasm!CWE789_Uncontrolled_Mem_Alloc__new_wchar_t_rand_68::bad()
+           6:    0x351 - CWE789_Uncontrolled_Mem_Alloc__new_wchar_t_rand_68a.wasm!main
+           7:   0x2769 - CWE789_Uncontrolled_Mem_Alloc__new_wchar_t_rand_68a.wasm!__main_void
+           8:    0x270 - CWE789_Uncontrolled_Mem_Alloc__new_wchar_t_rand_68a.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: wasm `unreachable` instruction executed

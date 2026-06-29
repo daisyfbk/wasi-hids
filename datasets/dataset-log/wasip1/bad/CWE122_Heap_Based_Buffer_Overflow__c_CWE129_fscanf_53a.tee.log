@@ -1,0 +1,22 @@
+2025-07-07T13:01:58.514461Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 60))
+2025-07-07T13:01:58.514567Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11b70 argv_buf=*guest 0x11b30
+2025-07-07T13:01:58.514601Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:01:58.514615Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:01:58.514630Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893318514628628)
+2025-07-07T13:01:58.514720Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(0) iovs=*guest 0x11988/1
+2025-07-07T13:01:58.515203Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(37)
+Error: failed to run main module `CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_53a.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x550 - CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_53a.wasm!CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_53d_badSink
+           1:    0x627 - CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_53a.wasm!CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_53c_badSink
+           2:    0x303 - CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_53a.wasm!CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_53b_badSink
+           3:    0x388 - CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_53a.wasm!CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_53_bad
+           4:    0x3fa - CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_53a.wasm!main
+           5:   0x31ea - CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_53a.wasm!__main_void
+           6:    0x2b4 - CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_53a.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x1d704fd4 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

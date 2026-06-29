@@ -1,0 +1,17 @@
+2025-07-07T13:03:32.828882Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 58))
+2025-07-07T13:03:32.829000Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x114e0 argv_buf=*guest 0x114a0
+2025-07-07T13:03:32.829036Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:03:32.829050Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:03:32.829066Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893412829064230)
+Error: failed to run main module `CWE457_Use_of_Uninitialized_Variable__int_pointer_10.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x2b6 - CWE457_Use_of_Uninitialized_Variable__int_pointer_10.wasm!CWE457_Use_of_Uninitialized_Variable__int_pointer_10_bad
+           1:    0x330 - CWE457_Use_of_Uninitialized_Variable__int_pointer_10.wasm!main
+           2:   0x2490 - CWE457_Use_of_Uninitialized_Variable__int_pointer_10.wasm!__main_void
+           3:    0x241 - CWE457_Use_of_Uninitialized_Variable__int_pointer_10.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x184ff9c6 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

@@ -1,0 +1,24 @@
+2025-07-07T13:01:54.183187Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 70))
+2025-07-07T13:01:54.183307Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x114e0 argv_buf=*guest 0x11490
+2025-07-07T13:01:54.183341Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:01:54.183356Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:01:54.183371Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893314183369395)
+Error: failed to run main module `CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63a.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0x58f4 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63a.wasm!memchr
+           1:   0x60ea - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63a.wasm!strnlen
+           2:   0x3d16 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63a.wasm!printf_core
+           3:   0x324a - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63a.wasm!vfprintf
+           4:   0x2769 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63a.wasm!printf
+           5:    0x4d4 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63a.wasm!printLine
+           6:    0x453 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63a.wasm!CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63b_badSink
+           7:    0x2d1 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63a.wasm!CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63_bad
+           8:    0x344 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63a.wasm!main
+           9:   0x25d4 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63a.wasm!__main_void
+          10:    0x243 - CWE121_Stack_Based_Buffer_Overflow__CWE806_char_declare_ncat_63a.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x41414141 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

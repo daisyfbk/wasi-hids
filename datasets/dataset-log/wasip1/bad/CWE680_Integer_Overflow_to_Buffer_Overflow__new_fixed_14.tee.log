@@ -1,0 +1,17 @@
+2025-07-07T13:04:02.631066Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 62))
+2025-07-07T13:04:02.631224Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11540 argv_buf=*guest 0x114f0
+2025-07-07T13:04:02.631259Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:04:02.631274Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:04:02.631288Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893442631287345)
+Error: failed to run main module `CWE680_Integer_Overflow_to_Buffer_Overflow__new_fixed_14.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x36e - CWE680_Integer_Overflow_to_Buffer_Overflow__new_fixed_14.wasm!CWE680_Integer_Overflow_to_Buffer_Overflow__new_fixed_14::bad()
+           1:    0x43c - CWE680_Integer_Overflow_to_Buffer_Overflow__new_fixed_14.wasm!main
+           2:   0x2681 - CWE680_Integer_Overflow_to_Buffer_Overflow__new_fixed_14.wasm!__main_void
+           3:    0x25a - CWE680_Integer_Overflow_to_Buffer_Overflow__new_fixed_14.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x20000 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

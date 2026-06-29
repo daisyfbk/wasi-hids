@@ -1,0 +1,18 @@
+2025-07-07T13:02:19.438480Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 44))
+2025-07-07T13:02:19.438610Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x114c0 argv_buf=*guest 0x11490
+2025-07-07T13:02:19.438645Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:19.438661Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:19.438676Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893339438675177)
+Error: failed to run main module `CWE126_Buffer_Overread__CWE129_rand_44.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x449 - CWE126_Buffer_Overread__CWE129_rand_44.wasm!badSink
+           1:    0x371 - CWE126_Buffer_Overread__CWE129_rand_44.wasm!CWE126_Buffer_Overread__CWE129_rand_44_bad
+           2:    0x4c6 - CWE126_Buffer_Overread__CWE129_rand_44.wasm!main
+           3:   0x2626 - CWE126_Buffer_Overread__CWE129_rand_44.wasm!__main_void
+           4:    0x244 - CWE126_Buffer_Overread__CWE129_rand_44.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x30b84e6c in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

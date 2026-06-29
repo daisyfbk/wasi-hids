@@ -1,0 +1,35 @@
+experiment_name: "rf_exp_02"
+description:
+  datasets: "New Tfidf dataset"
+  mode: "Training full"
+  random_state: 42
+  test_size: 0.2
+  val_size: 0.2
+  max_len: 10
+  max_per_label: 100
+  date: "14-02-2026"
+
+datasets:
+  tfidf: datasets/processed/new/balanced/all_cwes_2_labels/tfidf/dataset.pkl
+
+output_dir: artifacts/14-02-2026/rf_exp_02
+training:
+  mode: full
+  params:
+    rf: 
+      n_estimators: 700
+      max_depth: null
+      min_samples_split: 10
+      min_samples_leaf: 4
+      random_state: 42
+      class_weight: "balanced"
+      max_features: "sqrt"
+      n_jobs: -1
+    tfidf:
+      token_pattern: '[^|\\s]+'
+      max_df: 0.8982354629224117
+      min_df: 1
+      norm: "l2"
+      min_ngram_range: 1
+      max_ngram_range: 4
+  

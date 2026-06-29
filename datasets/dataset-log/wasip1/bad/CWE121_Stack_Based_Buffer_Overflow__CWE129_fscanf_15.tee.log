@@ -1,0 +1,19 @@
+2025-07-07T13:01:40.500852Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 58))
+2025-07-07T13:01:40.500959Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11b70 argv_buf=*guest 0x11b30
+2025-07-07T13:01:40.500993Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:01:40.501008Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:01:40.501024Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893300501022429)
+2025-07-07T13:01:40.501114Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(0) iovs=*guest 0x11958/1
+2025-07-07T13:01:40.501543Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(37)
+Error: failed to run main module `CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_15.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x3d4 - CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_15.wasm!CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_15_bad
+           1:    0x4cd - CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_15.wasm!main
+           2:   0x3096 - CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_15.wasm!__main_void
+           3:    0x2b0 - CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_15.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x1d704f24 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

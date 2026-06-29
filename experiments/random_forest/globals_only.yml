@@ -1,0 +1,28 @@
+experiment_name: "rf_exp_01"
+description:
+  datasets: "New globals dataset"
+  mode: "Training full"
+  random_state: 42
+  test_size: 0.2
+  val_size: 0.2
+  max_len: 10
+  max_per_label: 100
+  date: "14-02-2026"
+
+datasets:
+  globals: datasets/processed/new/balanced/all_cwes_2_labels/globals/dataset.pkl
+
+output_dir: artifacts/14-02-2026/rf_exp_01
+training:
+  mode: full
+  params:
+    rf: 
+      n_estimators: 300
+      max_depth: 48
+      min_samples_split: 50
+      min_samples_leaf: 2
+      random_state: 42
+      class_weight: "balanced"
+      max_features: "log2"
+
+      

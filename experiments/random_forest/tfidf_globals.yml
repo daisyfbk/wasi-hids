@@ -1,0 +1,36 @@
+experiment_name: "rf_exp_03"
+description:
+  datasets: "New Tfidf + globals dataset"
+  mode: "Training full"
+  random_state: 42
+  test_size: 0.2
+  val_size: 0.2
+  max_len: 10
+  max_per_label: 100
+  date: "13-02-2026"
+
+datasets:
+  tfidf: datasets/processed/new/balanced/all_cwes/tfidf/dataset.pkl
+  globals: datasets/processed/new/balanced/all_cwes/globals/dataset.pkl
+
+output_dir: artifacts/13-02-2026/rf_exp_03
+training:
+  mode: full
+  params:
+    rf: 
+      n_estimators: 1000
+      max_depth: 48
+      min_samples_split: 20
+      min_samples_leaf: 1
+      random_state: 42
+      class_weight: "balanced"
+      max_features: 0.3
+      n_jobs: -1
+  
+    tfidf:
+      token_pattern: '[^|\\s]+'
+      max_df: 0.9256787938921244
+      min_df: 3
+      norm: "l1"
+      min_ngram_range: 2
+      max_ngram_range: 5

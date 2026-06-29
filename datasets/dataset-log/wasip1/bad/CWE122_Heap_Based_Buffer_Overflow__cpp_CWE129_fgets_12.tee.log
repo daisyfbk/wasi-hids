@@ -1,0 +1,19 @@
+2025-07-07T13:02:04.312398Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 60))
+2025-07-07T13:02:04.312518Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11a10 argv_buf=*guest 0x119d0
+2025-07-07T13:02:04.312552Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:04.312566Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:04.312581Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893324312580138)
+2025-07-07T13:02:04.312622Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: fd=Fd(0) iovs=*guest 0x11948/1
+2025-07-07T13:02:04.313059Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="fd_read"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(37)
+Error: failed to run main module `CWE122_Heap_Based_Buffer_Overflow__cpp_CWE129_fgets_12.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x478 - CWE122_Heap_Based_Buffer_Overflow__cpp_CWE129_fgets_12.wasm!CWE122_Heap_Based_Buffer_Overflow__cpp_CWE129_fgets_12::bad()
+           1:    0x768 - CWE122_Heap_Based_Buffer_Overflow__cpp_CWE129_fgets_12.wasm!main
+           2:   0x2a4a - CWE122_Heap_Based_Buffer_Overflow__cpp_CWE129_fgets_12.wasm!__main_void
+           3:    0x287 - CWE122_Heap_Based_Buffer_Overflow__cpp_CWE129_fgets_12.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0x1d704e74 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access

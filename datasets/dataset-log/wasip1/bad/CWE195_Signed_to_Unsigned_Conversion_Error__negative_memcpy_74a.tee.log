@@ -1,0 +1,18 @@
+2025-07-07T13:02:48.058574Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 69))
+2025-07-07T13:02:48.058750Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11570 argv_buf=*guest 0x11520
+2025-07-07T13:02:48.058830Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:02:48.058884Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:02:48.058914Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893368058912117)
+Error: failed to run main module `CWE195_Signed_to_Unsigned_Conversion_Error__negative_memcpy_74a.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:   0xb56b - CWE195_Signed_to_Unsigned_Conversion_Error__negative_memcpy_74a.wasm!memcpy
+           1:    0x429 - CWE195_Signed_to_Unsigned_Conversion_Error__negative_memcpy_74a.wasm!CWE195_Signed_to_Unsigned_Conversion_Error__negative_memcpy_74::badSink(std::__2::map<int, int, std::__2::less<int>, std::__2::allocator<std::__2::pair<int const, int>>>)
+           2:   0x30b4 - CWE195_Signed_to_Unsigned_Conversion_Error__negative_memcpy_74a.wasm!CWE195_Signed_to_Unsigned_Conversion_Error__negative_memcpy_74::bad()
+           3:   0x3718 - CWE195_Signed_to_Unsigned_Conversion_Error__negative_memcpy_74a.wasm!main
+           4:   0x7f39 - CWE195_Signed_to_Unsigned_Conversion_Error__negative_memcpy_74a.wasm!__main_void
+           5:    0x318 - CWE195_Signed_to_Unsigned_Conversion_Error__negative_memcpy_74a.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: wasm trap: out of bounds memory access

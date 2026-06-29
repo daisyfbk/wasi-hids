@@ -1,0 +1,18 @@
+2025-07-07T13:01:40.710165Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_sizes_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok((1, 57))
+2025-07-07T13:01:40.710312Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: argv=*guest 0x11540 argv_buf=*guest 0x11500
+2025-07-07T13:01:40.710350Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="args_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(())
+2025-07-07T13:01:40.710389Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: id=Realtime precision=1000000000
+2025-07-07T13:01:40.710406Z TRACE wiggle abi{module="wasi_snapshot_preview1" function="clock_time_get"}: wasmtime_wasi::preview1::wasi_snapshot_preview1: result=Ok(1751893300710404249)
+Error: failed to run main module `CWE121_Stack_Based_Buffer_Overflow__CWE129_rand_81a.wasm`
+
+Caused by:
+    0: failed to invoke command default
+    1: error while executing at wasm backtrace:
+           0:    0x33d - CWE121_Stack_Based_Buffer_Overflow__CWE129_rand_81a.wasm!CWE121_Stack_Based_Buffer_Overflow__CWE129_rand_81::CWE121_Stack_Based_Buffer_Overflow__CWE129_rand_81_bad::action(int) const
+           1:    0x52b - CWE121_Stack_Based_Buffer_Overflow__CWE129_rand_81a.wasm!CWE121_Stack_Based_Buffer_Overflow__CWE129_rand_81::bad()
+           2:    0x64c - CWE121_Stack_Based_Buffer_Overflow__CWE129_rand_81a.wasm!main
+           3:   0x28a6 - CWE121_Stack_Based_Buffer_Overflow__CWE129_rand_81a.wasm!__main_void
+           4:    0x257 - CWE121_Stack_Based_Buffer_Overflow__CWE129_rand_81a.wasm!_start
+       note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information
+    2: memory fault at wasm address 0xd0105d74 in linear memory of size 0x20000
+    3: wasm trap: out of bounds memory access
