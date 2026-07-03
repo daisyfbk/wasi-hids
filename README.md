@@ -1,6 +1,4 @@
-# wasi_hids
-
-Machine learning-based vulnerability detection in WebAssembly using WASI execution traces.
+# Machine learning-based vulnerability detection in WebAssembly using WASI execution traces.
 
 WebAssembly (WASM) is increasingly used in server-side and edge environments as a lightweight isolation mechanism. Modules interact with the host through the WebAssembly System Interface (WASI), a capability-based interface that restricts resource access. However, capability enforcement does not determine whether a module uses its permitted resources in a benign way — vulnerabilities inside the module may affect the sequence, arguments, or return values of otherwise legitimate WASI calls. This makes the host-module boundary a useful observation point for machine learning-based vulnerability detection.
 
